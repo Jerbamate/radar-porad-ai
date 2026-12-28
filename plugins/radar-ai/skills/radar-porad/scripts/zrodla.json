@@ -1,0 +1,22 @@
+[
+  {"id":"claude-platform","nazwa":"Claude Platform: release notes","dostawca":"claude","typ":"oficjalne","format":"md","url":"https://platform.claude.com/docs/en/release-notes/overview.md","strona":"https://platform.claude.com/docs/en/release-notes/overview"},
+  {"id":"claude-code","nazwa":"Claude Code: wydania","dostawca":"claude","typ":"oficjalne","format":"feed","limit":6,"url":"https://github.com/anthropics/claude-code/releases.atom"},
+  {"id":"anthropic-engineering","nazwa":"Anthropic Engineering","dostawca":"claude","typ":"oficjalne","format":"anthropic-html","url":"https://www.anthropic.com/engineering"},
+  {"id":"anthropic-skills","nazwa":"anthropics/skills: zmiany","dostawca":"claude","typ":"oficjalne","format":"feed","limit":5,"url":"https://github.com/anthropics/skills/commits/main.atom"},
+  {"id":"anthropic-cookbooks","nazwa":"Claude Cookbooks: zmiany","dostawca":"claude","typ":"oficjalne","format":"feed","limit":5,"url":"https://github.com/anthropics/claude-cookbooks/commits/main.atom"},
+  {"id":"openai-dev","nazwa":"OpenAI Developers","dostawca":"gpt","typ":"oficjalne","format":"feed","url":"https://developers.openai.com/rss.xml"},
+  {"id":"openai-codex","nazwa":"Codex: changelog","dostawca":"gpt","typ":"oficjalne","format":"feed","limit":6,"url":"https://developers.openai.com/codex/changelog/rss.xml"},
+  {"id":"openai-news","nazwa":"OpenAI News","dostawca":"gpt","typ":"oficjalne","format":"feed","url":"https://openai.com/news/rss.xml"},
+  {"id":"gemini-api","nazwa":"Gemini API: release notes","dostawca":"gemini","typ":"oficjalne","format":"md","url":"https://ai.google.dev/gemini-api/docs/changelog.md.txt","strona":"https://ai.google.dev/gemini-api/docs/changelog"},
+  {"id":"google-ai","nazwa":"Google AI Blog","dostawca":"gemini","typ":"oficjalne","format":"feed","url":"https://blog.google/technology/ai/rss/"},
+  {"id":"deepmind","nazwa":"Google DeepMind","dostawca":"gemini","typ":"oficjalne","format":"feed","url":"https://deepmind.google/blog/rss.xml"},
+  {"id":"mistral","nazwa":"Mistral","dostawca":"inne","typ":"oficjalne","format":"feed","url":"https://mistral.ai/rss.xml"},
+  {"id":"copilot","nazwa":"GitHub Copilot: changelog","dostawca":"inne","typ":"oficjalne","format":"feed","limit":6,"url":"https://github.blog/changelog/label/copilot/feed/"},
+  {"id":"cursor","nazwa":"Cursor: changelog","dostawca":"inne","typ":"oficjalne","format":"feed","limit":5,"url":"https://cursor.com/changelog/rss.xml"},
+  {"id":"huggingface","nazwa":"Hugging Face Blog","dostawca":"inne","typ":"oficjalne","format":"feed","url":"https://huggingface.co/blog/feed.xml"},
+  {"id":"agentskills","nazwa":"Standard Agent Skills: zmiany","dostawca":"inne","typ":"oficjalne","format":"feed","limit":4,"url":"https://github.com/agentskills/agentskills/commits/main.atom"},
+  {"id":"simonw","nazwa":"Simon Willison","dostawca":"inne","typ":"ekspert","format":"feed","url":"https://simonwillison.net/atom/everything/"},
+  {"id":"latent-space","nazwa":"Latent Space","dostawca":"inne","typ":"ekspert","format":"feed","limit":6,"url":"https://www.latent.space/feed"},
+  {"id":"hamel","nazwa":"Hamel Husain","dostawca":"inne","typ":"ekspert","format":"feed","limit":5,"url":"https://hamel.dev/index.xml"},
+  {"id":"eugeneyan","nazwa":"Eugene Yan","dostawca":"inne","typ":"ekspert","format":"feed","limit":5,"url":"https://eugeneyan.com/rss/"}
+]

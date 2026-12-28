@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar porad AI</title>
+<meta name="description" content="Sprawdzone porady i skille do pracy z Claude, GPT, Gemini i innymi modelami. Nowości z oficjalnych źródeł codziennie.">
+<meta name="repo" content="Jerbamate/radar-porad-ai">
+<link rel="icon" href="ikona.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styl.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="pomin" href="#tresc">Przejdź do treści</a>
+<header>
+  <a class="marka" href="#nowosci">Radar porad AI</a>
+  <div class="filtry">
+    <label class="szukaj"><span class="ukryte">Szukaj porad, skilli i nowości</span>
+      <input id="szukaj" type="search" placeholder="Szukaj, np. effort albo MCP" autocomplete="off"></label>
+    <fieldset id="modele"><legend class="ukryte">Pokaż dla modelu</legend>
+      <label><input type="radio" name="model" value="" checked><span>Wszystkie</span></label>
+      <label><input type="radio" name="model" value="claude"><span>Claude</span></label>
+      <label><input type="radio" name="model" value="gpt"><span>GPT</span></label>
+      <label><input type="radio" name="model" value="gemini"><span>Gemini</span></label>
+      <label><input type="radio" name="model" value="inne"><span>Inne</span></label>
+    </fieldset>
+  </div>
+</header>
+<div class="uklad">
+  <nav aria-label="Kategorie"><ul id="zakladki"></ul></nav>
+  <main id="tresc" tabindex="-1" aria-live="polite"><p>Wczytuję…</p><noscript><p>Strona wymaga JavaScriptu.</p></noscript></main>
+</div>
+</body>
+</html>

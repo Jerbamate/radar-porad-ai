@@ -1,0 +1,1321 @@
+{
+ "zaktualizowano": "2026-12-28T00:13:02.245Z",
+ "zrodel": 20,
+ "bledy": [],
+ "wpisy": [
+  {
+   "tytul": "Dedicated cryptanalysis safeguards for Gemini",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "data": "2026-12-27",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "data": "2026-12-27",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "data": "2026-12-27",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "data": "2026-12-27",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Secret scanning adds Anthropic and Baseten detectors",
+   "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+   "data": "2026-12-26",
+   "zrodlo": "copilot",
+   "nazwa": "GitHub Copilot: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Quoting Sholto Douglas, Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "data": "2026-12-26",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "url": "https://latent.space/p/goodfire-2/",
+   "data": "2026-12-26",
+   "zrodlo": "latent-space",
+   "nazwa": "Latent Space",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "2026 Year in Review",
+   "url": "https://eugeneyan.com/writing/2026-review",
+   "data": "2026-12-26",
+   "zrodlo": "eugeneyan",
+   "nazwa": "Eugene Yan",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Pelican brass band Christmas carols",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "data": "2026-12-25",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "data": "2026-12-25",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "datasette-sparklines 0.1",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "data": "2026-12-25",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "v2.1.358",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+   "data": "2026-12-24",
+   "zrodlo": "claude-code",
+   "nazwa": "Claude Code: wydania",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Automations cron trigger and more in Copilot for JetBrains",
+   "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+   "data": "2026-12-24",
+   "zrodlo": "copilot",
+   "nazwa": "GitHub Copilot: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "data": "2026-12-24",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "url": "https://latent.space/p/greptile/",
+   "data": "2026-12-24",
+   "zrodlo": "latent-space",
+   "nazwa": "Latent Space",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "url": "https://latent.space/p/ainews-agent-oversight/",
+   "data": "2026-12-24",
+   "zrodlo": "latent-space",
+   "nazwa": "Latent Space",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "v2.1.357",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+   "data": "2026-12-23",
+   "zrodlo": "claude-code",
+   "nazwa": "Claude Code: wydania",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Codex CLI Release: 0.180.0",
+   "url": "https://developers.openai.com/codex/changelog/#github-release-493867928",
+   "data": "2026-12-23",
+   "zrodlo": "openai-codex",
+   "nazwa": "Codex: changelog",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Animating worlds",
+   "url": "https://openai.com/index/animating-worlds",
+   "data": "2026-12-23",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "A Sonnet for Another Machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "data": "2026-12-23",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+   "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+   "data": "2026-12-23",
+   "zrodlo": "copilot",
+   "nazwa": "GitHub Copilot: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Datasette Edit (Datasette Advent Day 23)",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "data": "2026-12-23",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "data": "2026-12-23",
+   "zrodlo": "simonw",
+   "nazwa": "Simon Willison",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "data": "2026-12-23",
+   "zrodlo": "latent-space",
+   "nazwa": "Latent Space",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "[AINews] The $100M market for your company's data",
+   "url": "https://latent.space/p/ainews-openhands-micro1/",
+   "data": "2026-12-23",
+   "zrodlo": "latent-space",
+   "nazwa": "Latent Space",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics…",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-22",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again a…",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-22",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-2…",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-22",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens, at the server timeout, or with pause_turn can return a resumption token. The client can send the…",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-22",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "v2.1.356",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+   "data": "2026-12-22",
+   "zrodlo": "claude-code",
+   "nazwa": "Claude Code: wydania",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "v2.1.355",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+   "data": "2026-12-22",
+   "zrodlo": "claude-code",
+   "nazwa": "Claude Code: wydania",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6, async to…",
+   "url": "https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070",
+   "data": "2026-12-22",
+   "zrodlo": "anthropic-skills",
+   "nazwa": "anthropics/skills: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "data": "2026-12-22",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "data": "2026-12-22",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "data": "2026-12-22",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "data": "2026-12-22",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "data": "2026-12-22",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Secret scanning adds a detector for Confluent",
+   "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+   "data": "2026-12-22",
+   "zrodlo": "copilot",
+   "nazwa": "GitHub Copilot: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Public monitoring adds alerts for generic patterns",
+   "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+   "data": "2026-12-22",
+   "zrodlo": "copilot",
+   "nazwa": "GitHub Copilot: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "data": "2026-12-22",
+   "zrodlo": "latent-space",
+   "nazwa": "Latent Space",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Ama…",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-21",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform, check that you meet the data retention requirement.",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-21",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, s…",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-21",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude…",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-21",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "On Claude Sonnet 5.6, thinking is always on and the default effort is medium. If you rely on Claude Sonnet 5.5’s high default, test several levels and set one explicitly.",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-21",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive a…",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview",
+   "data": "2026-12-21",
+   "zrodlo": "claude-platform",
+   "nazwa": "Claude Platform: release notes",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "v2.1.354",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "data": "2026-12-21",
+   "zrodlo": "claude-code",
+   "nazwa": "Claude Code: wydania",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "data": "2026-12-21",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "GPT-Ada helps physicists make progress on decades-old problems",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "data": "2026-12-21",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "data": "2026-12-21",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+   "data": "2026-12-21",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "data": "2026-12-21",
+   "zrodlo": "openai-news",
+   "nazwa": "OpenAI News",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "70 of our most helpful tips and prompts of 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "data": "2026-12-21",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Email notification fixes on github.com",
+   "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+   "data": "2026-12-21",
+   "zrodlo": "copilot",
+   "nazwa": "GitHub Copilot: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "data": "2026-12-21",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "data": "2026-12-21",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "GPT-6.3 Astra for Developers",
+   "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
+   "data": "2026-12-19",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "v2.1.353",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+   "data": "2026-12-18",
+   "zrodlo": "claude-code",
+   "nazwa": "Claude Code: wydania",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Gemini Helium (gemini-helium) generally available (GA): Released Gemini Helium (gemini-helium) on both the free and paid tiers in Google AI Studio and the Gemini API (across both the Interactions API and generateContent…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-18",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Automatic (AUTO) video processing mode: Added \"auto\" (media_processing=\"AUTO\" on generateContent) video processing so the server routes short clips through static processing and long videos through agentic processing wi…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-18",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "data": "2026-12-18",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "data": "2026-12-18",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Codex CLI Release: 0.179.0",
+   "url": "https://developers.openai.com/codex/changelog/#github-release-487135826",
+   "data": "2026-12-17",
+   "zrodlo": "openai-codex",
+   "nazwa": "Codex: changelog",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Introducing EmbeddingGemma for Biomedicine",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "data": "2026-12-17",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+   "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+   "data": "2026-12-17",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "What artists taught us about creative tools in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "data": "2026-12-17",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Mistral 5. Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "data": "2026-12-17",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "data": "2026-12-17",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "data": "2026-12-17",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "data": "2026-12-17",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "SmolSwarm: learning to collaborate through self-distillation",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "data": "2026-12-17",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Lies, Damned Lies, and AI Benchmarks",
+   "url": "https://hamel.dev/blog/posts/benchmarks/",
+   "data": "2026-12-17",
+   "zrodlo": "hamel",
+   "nazwa": "Hamel Husain",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (We…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-16",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Gemini Live Duplex 1 (gemini-live-duplex-1): Released Gemini Live Duplex 1 on v1beta via the Live Interactions API (WebRTC and WebSocket only; available on both the Free and Paid tiers with tiered concurrent-session cap…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-16",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Live Interactions API (WebRTC and WebSocket): Added real-time WebRTC (/v1beta/interactions/{id}:webrtc) and WebSocket (wss://generativelanguage.googleapis.com/v1beta/interactions/live) streaming with interaction-scoped…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-16",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "data": "2026-12-16",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "data": "2026-12-16",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Advancing frontier cyber defense with Gemini Titanium",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "data": "2026-12-16",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Hugging Face Memo Series",
+   "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "data": "2026-12-16",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release",
+   "data": "2026-12-16",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "docs: update PR review notebooks and require claude-agent-sdk 0.2.192…",
+   "url": "https://github.com/anthropics/claude-cookbooks/commit/6456e20168a6041444f863c702f8b742497b27a1",
+   "data": "2026-12-15",
+   "zrodlo": "anthropic-cookbooks",
+   "nazwa": "Claude Cookbooks: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Codex CLI Release: 0.178.0",
+   "url": "https://developers.openai.com/codex/changelog/#github-release-483942721",
+   "data": "2026-12-15",
+   "zrodlo": "openai-codex",
+   "nazwa": "Codex: changelog",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Gemini 4 Argon deprecation: gemini-4-argon is deprecated and is no longer available to select in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route t…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-15",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Gemini Decision 2 (gemini-decision-2): Released Gemini Decision 2 alongside Gemini Decision 1 on the Decisions API (v1beta). Gemini Decision 2 evaluates text, images, video, audio, and PDFs with zero output tokens, retu…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-15",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Lyria 4 (lyria-4) generally available (GA): Released Lyria 4 (lyria-4) on the paid tier (no free tier) at $0.10 per request, including each edit turn. Lyria 4 generates 48 kHz stereo full-length songs (roughly 45 second…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-15",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Lyria RealTime shutdown: As announced on December 8, 2026, lyria-realtime-exp and the Live Music API (BidiGenerateMusic endpoint) were shut down. The lyria-realtime-exp model is no longer available in the Gemini API or…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-15",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "A more helpful creative agent in Google Flow",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "data": "2026-12-15",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "data": "2026-12-15",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "How scientists really use AI, according to new data",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "data": "2026-12-15",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "3 things we learned from 60 million AI interactions",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "data": "2026-12-15",
+   "zrodlo": "google-ai",
+   "nazwa": "Google AI Blog",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "data": "2026-12-15",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "data": "2026-12-15",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Gemini Decision 2: A frontier decision model",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "data": "2026-12-15",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "data": "2026-12-15",
+   "zrodlo": "huggingface",
+   "nazwa": "Hugging Face Blog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Chat and Work are now in one place",
+   "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-14-chat-and-work",
+   "data": "2026-12-14",
+   "zrodlo": "openai-codex",
+   "nazwa": "Codex: changelog",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Skydive in the ChatGPT desktop app for Mac",
+   "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-14-skydive",
+   "data": "2026-12-14",
+   "zrodlo": "openai-codex",
+   "nazwa": "Codex: changelog",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Codex CLI Release: 0.177.4",
+   "url": "https://developers.openai.com/codex/changelog/#github-release-479869332",
+   "data": "2026-12-12",
+   "zrodlo": "openai-codex",
+   "nazwa": "Codex: changelog",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "NeurIPS 2026 Workshop Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "url": "https://eugeneyan.com/speaking/neurips-2026",
+   "data": "2026-12-12",
+   "zrodlo": "eugeneyan",
+   "nazwa": "Eugene Yan",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Upcoming Gemini 4 prompt caching updates and pricing changes (effective January 12, 2027): Starting January 12, 2027, cache writes on all Gemini 4 models cost 1.25x your service tier's base input rate. In exchange, prom…",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "data": "2026-12-11",
+   "zrodlo": "gemini-api",
+   "nazwa": "Gemini API: release notes",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Easing power grid congestion",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "data": "2026-12-11",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Accurate, robust transcription for real-world audio",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "data": "2026-12-10",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "data": "2026-12-10",
+   "zrodlo": "deepmind",
+   "nazwa": "Google DeepMind",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "feat: add PR review cookbooks for the Agent SDK and Managed Agents (#…",
+   "url": "https://github.com/anthropics/claude-cookbooks/commit/5484c267fba9131143ec5490643ad424faba18b4",
+   "data": "2026-12-09",
+   "zrodlo": "anthropic-cookbooks",
+   "nazwa": "Claude Cookbooks: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Multiplayer Agents Everywhere you Work",
+   "url": "https://cursor.com/changelog/multiplayer-slack",
+   "data": "2026-12-07",
+   "zrodlo": "cursor",
+   "nazwa": "Cursor: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Update claude-api skill: harness audit, vision, and SDK examples (#2335)",
+   "url": "https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0",
+   "data": "2026-12-04",
+   "zrodlo": "anthropic-skills",
+   "nazwa": "anthropics/skills: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Introducing Mistral Crash Dynamics.",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "data": "2026-12-03",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+   "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+   "data": "2026-12-02",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Content authenticity and detection tools for generative AI transparency",
+   "url": "https://mistral.ai/news/content-authenticity/",
+   "data": "2026-12-02",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+   "url": "https://mistral.ai/news/glm-5-4/",
+   "data": "2026-12-02",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, an…",
+   "url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
+   "data": "2026-12-01",
+   "zrodlo": "anthropic-skills",
+   "nazwa": "anthropics/skills: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Voxtral Transcribe 3: Under the hood.",
+   "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/",
+   "data": "2026-12-01",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Introducing Mistral Multimodal Embed",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+   "data": "2026-11-30",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Migrating our Messages API to Rust",
+   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "data": "2026-11-25",
+   "zrodlo": "anthropic-engineering",
+   "nazwa": "Anthropic Engineering",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+   "url": "https://eugeneyan.com/writing/public-evals",
+   "data": "2026-11-22",
+   "zrodlo": "eugeneyan",
+   "nazwa": "Eugene Yan",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "ci: use claude-code-action v1 (#979)",
+   "url": "https://github.com/anthropics/claude-cookbooks/commit/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3",
+   "data": "2026-11-20",
+   "zrodlo": "anthropic-cookbooks",
+   "nazwa": "Claude Cookbooks: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.p…",
+   "url": "https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+   "data": "2026-11-16",
+   "zrodlo": "anthropic-skills",
+   "nazwa": "anthropics/skills: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Update docx, pptx, xlsx, and pdf skills (#2217)",
+   "url": "https://github.com/anthropics/skills/commit/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
+   "data": "2026-11-14",
+   "zrodlo": "anthropic-skills",
+   "nazwa": "anthropics/skills: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "The components of agent memory",
+   "url": "https://www.anthropic.com/research/components-of-agent-memory",
+   "data": "2026-11-06",
+   "zrodlo": "anthropic-engineering",
+   "nazwa": "Anthropic Engineering",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Voice Chat with Agents",
+   "url": "https://cursor.com/changelog/voice-chat",
+   "data": "2026-11-06",
+   "zrodlo": "cursor",
+   "nazwa": "Cursor: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Le Chonk brings the brains. Studio puts it to work.",
+   "url": "https://mistral.ai/news/build-with-studio/",
+   "data": "2026-11-05",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Build Live Apps in Cursor",
+   "url": "https://cursor.com/changelog/build-live-apps",
+   "data": "2026-11-05",
+   "zrodlo": "cursor",
+   "nazwa": "Cursor: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "fix(registry): remove duplicate agent security review entry (#958)",
+   "url": "https://github.com/anthropics/claude-cookbooks/commit/ce8b2629efe8b24048b127b4c79af1e9cbab93d4",
+   "data": "2026-11-04",
+   "zrodlo": "anthropic-cookbooks",
+   "nazwa": "Claude Cookbooks: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "feat(managed_agents): add a dreaming cookbook (#959)",
+   "url": "https://github.com/anthropics/claude-cookbooks/commit/d4bd2fb364a7daa77fa90390800ba3aafffd2d1f",
+   "data": "2026-11-04",
+   "zrodlo": "anthropic-cookbooks",
+   "nazwa": "Claude Cookbooks: zmiany",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "AAIF Donation: Add governance and maintainers (#648)",
+   "url": "https://github.com/agentskills/agentskills/commit/83021e2be457a9b6679148719c1f6074f0ad975e",
+   "data": "2026-11-04",
+   "zrodlo": "agentskills",
+   "nazwa": "Standard Agent Skills: zmiany",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "AAIF Donation: Add LF Projects legal notice to site footer (#649)",
+   "url": "https://github.com/agentskills/agentskills/commit/d6dd4b71cee7a320ae7d52e1d8711b6806ac8201",
+   "data": "2026-11-04",
+   "zrodlo": "agentskills",
+   "nazwa": "Standard Agent Skills: zmiany",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Le Chonk: Built for Coders, Trusted by Defenders.",
+   "url": "https://mistral.ai/news/mistral-large-4-oss/",
+   "data": "2026-10-29",
+   "zrodlo": "mistral",
+   "nazwa": "Mistral",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Agent SDK",
+   "url": "https://cursor.com/changelog/agent-sdk",
+   "data": "2026-10-20",
+   "zrodlo": "cursor",
+   "nazwa": "Cursor: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "How To Use Decision Models for Evals",
+   "url": "https://hamel.dev/blog/posts/decision-model-evals/",
+   "data": "2026-10-20",
+   "zrodlo": "hamel",
+   "nazwa": "Hamel Husain",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Cloud Agent Canvases and Environment Improvements",
+   "url": "https://cursor.com/changelog/cloud-agent-canvases-and-environments",
+   "data": "2026-10-16",
+   "zrodlo": "cursor",
+   "nazwa": "Cursor: changelog",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Redesigning source control at Anthropic",
+   "url": "https://www.anthropic.com/research/redesigning-source-control",
+   "data": "2026-10-13",
+   "zrodlo": "anthropic-engineering",
+   "nazwa": "Anthropic Engineering",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Claude’s new auto eval tool",
+   "url": "https://hamel.dev/blog/posts/claude-auto-evals/",
+   "data": "2026-09-30",
+   "zrodlo": "hamel",
+   "nazwa": "Hamel Husain",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "AI Evals: Everything You Need to Know",
+   "url": "https://hamel.dev/blog/posts/evals-faq/",
+   "data": "2026-09-18",
+   "zrodlo": "hamel",
+   "nazwa": "Hamel Husain",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "AI Product Engineering Notes",
+   "url": "https://hamel.dev/",
+   "data": "2026-08-12",
+   "zrodlo": "hamel",
+   "nazwa": "Hamel Husain",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "docs: add OpenClaw to client showcase (#492)",
+   "url": "https://github.com/agentskills/agentskills/commit/69ef37e9424c0a7ea9dd2293b559e43ec8176379",
+   "data": "2026-08-09",
+   "zrodlo": "agentskills",
+   "nazwa": "Standard Agent Skills: zmiany",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Merge pull request #491 from teknium1/add-hermes-agent",
+   "url": "https://github.com/agentskills/agentskills/commit/29a8a89f30760b95b9953a9317b63345f73646af",
+   "data": "2026-08-09",
+   "zrodlo": "agentskills",
+   "nazwa": "Standard Agent Skills: zmiany",
+   "dostawca": "inne",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "AI Engineer 2026 - Using LLMs to Secure Source Code",
+   "url": "https://eugeneyan.com/speaking/aie-2026",
+   "data": "2026-06-30",
+   "zrodlo": "eugeneyan",
+   "nazwa": "Eugene Yan",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Patterns for Building Cybersecurity Evals",
+   "url": "https://eugeneyan.com/writing/cybersecurity-evals",
+   "data": "2026-06-21",
+   "zrodlo": "eugeneyan",
+   "nazwa": "Eugene Yan",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
+   "tytul": "Realtime prompting guide",
+   "url": "https://platform.openai.com/docs/guides/realtime-models-prompting",
+   "data": "2026-05-05",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "OpenAI Developers plugin",
+   "url": "https://developers.openai.com/learn/developers-codex-plugin/",
+   "data": "2026-04-30",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "API deployment checklist",
+   "url": "https://developers.openai.com/api/docs/guides/deployment-checklist/",
+   "data": "2026-04-17",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Codex for (almost) everything",
+   "url": "https://www.youtube.com/watch?v=Lm7-yFZ5fZQ",
+   "data": "2026-04-16",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Codex Prompting Guide",
+   "url": "https://developers.openai.com/cookbook/examples/codex/codex_prompting_guide/",
+   "data": "2026-02-25",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Introducing the Codex app",
+   "url": "https://www.youtube.com/watch?v=HFM3se4lNiw",
+   "data": "2026-02-02",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Codex in JetBrains IDEs",
+   "url": "https://www.youtube.com/watch?v=1XkVsE9-ZK4",
+   "data": "2026-01-22",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Docs MCP",
+   "url": "https://developers.openai.com/learn/docs-mcp/",
+   "data": "2026-01-06",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Modernizing your Codebase with Codex",
+   "url": "https://developers.openai.com/cookbook/examples/codex/code_modernization/",
+   "data": "2025-11-19",
+   "zrodlo": "openai-dev",
+   "nazwa": "OpenAI Developers",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  }
+ ]
+}

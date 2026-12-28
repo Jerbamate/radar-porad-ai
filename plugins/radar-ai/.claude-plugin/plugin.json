@@ -1,0 +1,7 @@
+{
+  "name": "radar-ai",
+  "version": "1.0.0",
+  "description": "Stałe wyszukiwanie sprawdzonych porad o modelach AI: oficjalne kanały Anthropic, OpenAI i Google, badanie z agentami Haiku i syntezą Opus oraz kontrola skilli przed instalacją.",
+  "license": "MIT",
+  "keywords": ["ai", "porady", "prompting", "research", "skills"]
+}

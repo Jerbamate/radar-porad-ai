@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "radar-porad-ai",
+  "description": "Skille do stałego wyszukiwania sprawdzonych porad o modelach AI",
+  "owner": { "name": "Radar porad AI" },
+  "plugins": [
+    {
+      "name": "radar-ai",
+      "source": "./plugins/radar-ai",
+      "description": "Nowości z oficjalnych źródeł, badanie wieloagentowe i kontrola skilli przed instalacją"
+    }
+  ]
+}

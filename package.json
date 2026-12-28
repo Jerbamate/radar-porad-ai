@@ -1,0 +1,12 @@
+{
+  "name": "radar-porad-ai",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "nowosci": "node plugins/radar-ai/skills/radar-porad/scripts/pobierz-nowosci.mjs --out public/data/nowosci.json",
+    "katalog": "node scripts/katalog.mjs",
+    "test": "node --test"
+  }
+}
