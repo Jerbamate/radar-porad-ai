@@ -1,7 +1,8 @@
 const $ = (s) => document.querySelector(s);
 const repo = $('meta[name="repo"]').content;
 const stan = { model: "", typ: "", szukaj: "" };
-const TYPY = { oficjalne: "Źródło oficjalne", ekspert: "Opinia praktyka", wywiad: "Wywiad lub wystąpienie", badanie: "Badanie", hackathon: "Hackathon" };
+const TYPY = { oficjalne: "Źródło oficjalne", ekspert: "Opinia praktyka", wywiad: "Wywiad lub wystąpienie", badanie: "Badanie", hackathon: "Hackathon", repo: "Nowe repozytorium" };
+const zGithuba = (w) => w.gwiazdki != null;
 const NAZWY = { claude: "Claude", gpt: "GPT", gemini: "Gemini", inne: "Inne" };
 
 // Treść zawsze trafia do DOM jako tekst, bo tytuły nowości pochodzą z zewnątrz.
@@ -60,11 +61,11 @@ function skill(s) {
 const pusto = () => el("p", {}, "Nic nie pasuje do filtrów. Wybierz „Wszystkie”, zmień rodzaj źródła albo skróć wyszukiwane słowo.");
 
 function widokNowosci(n) {
-  const wpisy = n.wpisy.filter(pasuje);
+  const wpisy = n.wpisy.filter((w) => !zGithuba(w) && pasuje(w));
   const dni = Map.groupBy ? Map.groupBy(wpisy, (w) => w.data) : wpisy.reduce((m, w) => m.set(w.data, [...(m.get(w.data) ?? []), w]), new Map());
   return [
     el("h1", {}, "Co nowego w modelach AI"),
-    el("p", { class: "wstep" }, `Wpisy z ${n.zrodel} kanałów: producenci, praktycy, wywiady i wystąpienia oraz prace z arXiv. Tytuły zostają w oryginale.`),
+    el("p", { class: "wstep" }, `Codzienny przegląd: producenci, praktycy, wywiady i wystąpienia oraz prace z arXiv. Tytuły zostają w oryginale.`),
     el("p", { class: "meta" }, `Pobrano ${new Date(n.zaktualizowano).toLocaleString("pl-PL", { dateStyle: "long", timeStyle: "short" })}.` +
       (n.bledy.length ? ` Nie odpowiedziały: ${n.bledy.map((b) => b.zrodlo).join(", ")}.` : "")),
     ...(wpisy.length ? [...dni].map(([d, lista]) =>
@@ -73,6 +74,23 @@ function widokNowosci(n) {
           el("div", { class: "meta" }, w.nazwa + " ", w.typ !== "oficjalne" ? etykieta(w.typ) : null,
             // TODO(transkrypcje): gdy wpis dostanie pole `transkrypcja` z adresem, pokaż tu link.
             w.typ === "wywiad" ? " Transkrypcja: wkrótce" : null)))))) : [pusto()]),
+  ];
+}
+
+function widokRepo(n) {
+  const wpisy = n.wpisy.filter((w) => zGithuba(w) && pasuje(w)).sort((a, b) => b.gwiazdki - a.gwiazdki);
+  const grupa = (tytul, typ) => {
+    const g = wpisy.filter((w) => w.typ === typ);
+    return g.length ? [el("h2", {}, tytul), el("ul", { class: "lista" }, ...g.map((w) => el("li", {}, el("h3", {}, link(w.tytul, w.url)),
+      el("p", {}, w.opis || "Autor nie dodał opisu."),
+      el("p", { class: "meta" }, `Gwiazdki: ${w.gwiazdki.toLocaleString("pl-PL")}, utworzono ${data(w.data)}`))))] : [];
+  };
+  return [
+    el("h1", {}, "Nowe repozytoria"),
+    el("p", { class: "wstep" }, "Repozytoria z ostatnich 30 dni, codziennie od nowa, według liczby gwiazdek. Opisy pochodzą od autorów."),
+    el("p", { class: "uwaga" }, "Tej listy nikt nie sprawdził. Gwiazdki nie świadczą o bezpieczeństwie, więc przejrzyj kod przed instalacją."),
+    ...grupa("Skille, Claude Code i MCP", "repo"), ...grupa("Pomysły z hackathonów", "hackathon"),
+    ...(wpisy.length ? [] : [pusto()]),
   ];
 }
 
@@ -114,7 +132,8 @@ const json = async (u) => {
 try {
   const [kat, nowosci] = await Promise.all([json("data/katalog.json"), json("data/nowosci.json")]);
   const zakladki = [
-    { id: "nowosci", nazwa: "Nowości", ile: () => nowosci.wpisy.filter(pasuje).length, widok: () => widokNowosci(nowosci) },
+    { id: "nowosci", nazwa: "Nowości", ile: () => nowosci.wpisy.filter((w) => !zGithuba(w) && pasuje(w)).length, widok: () => widokNowosci(nowosci) },
+    { id: "repozytoria", nazwa: "Nowe repozytoria", ile: () => nowosci.wpisy.filter((w) => zGithuba(w) && pasuje(w)).length, widok: () => widokRepo(nowosci) },
     { id: "nasze-skille", nazwa: "Gotowe skille", ile: () => NASZE.length, widok: widokNaszych },
     ...kat.kategorie.map((k) => ({ id: k.id, nazwa: k.nazwa,
       ile: () => [...kat.porady, ...kat.skille].filter((x) => x.kat === k.id && pasuje(x)).length,

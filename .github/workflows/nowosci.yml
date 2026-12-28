@@ -16,6 +16,8 @@ jobs:
         with:
           node-version: 22
       - run: npm run nowosci
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - run: npm test
       - name: Zapisz zmiany
         run: |

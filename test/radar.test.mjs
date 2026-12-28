@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { bezpiecznyUrl, czysty, parsujAnthropic, parsujFeed, parsujMd, wybierz } from "../plugins/radar-ai/skills/radar-porad/scripts/pobierz-nowosci.mjs";
+import { bezpiecznyUrl, czysty, parsujAnthropic, parsujFeed, parsujGithub, parsujMd, wybierz } from "../plugins/radar-ai/skills/radar-porad/scripts/pobierz-nowosci.mjs";
 const czytaj = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
 
 test("RSS i Atom: tytuł, adres i data", () => {
@@ -15,6 +15,11 @@ test("odrzuca adresy inne niż https i wpisy bez daty", () => {
   assert.equal(bezpiecznyUrl("http://a.pl"), null);
   assert.deepEqual(parsujFeed(`<item><title>x</title><link>javascript:alert(1)</link><pubDate>Tue, 22 Dec 2026 12:00:42 GMT</pubDate></item>`), []);
   assert.deepEqual(parsujFeed(`<item><title>x</title><link>https://a.pl</link></item>`), []);
+});
+test("repozytoria z API GitHuba", () => {
+  const items = [{ full_name: "a/b", description: "<b>Opis</b>", stargazers_count: 5, html_url: "https://github.com/a/b", created_at: "2026-12-20T01:00:00Z" },
+    { full_name: "x/y", description: null, stargazers_count: 1, html_url: "javascript:1", created_at: "2026-12-20T01:00:00Z" }];
+  assert.deepEqual(parsujGithub(JSON.stringify({ items })), [{ tytul: "a/b", opis: "Opis", gwiazdki: 5, url: "https://github.com/a/b", data: "2026-12-20" }]);
 });
 test("filtr tytułów i pomijanie krótkich filmów", () => {
   const w = [{ tytul: "AI agents", url: "https://y.com/watch?v=1" }, { tytul: "Roman Empire", url: "https://y.com/watch?v=2" }, { tytul: "AI", url: "https://y.com/shorts/3" }];

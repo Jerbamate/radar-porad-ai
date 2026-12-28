@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Pobiera nowości z zaufanych źródeł (zrodla.json). Node 20+, bez zależności.
-// Użycie: node pobierz-nowosci.mjs [--dni 14] [--dostawca claude|gpt|gemini|inne] [--typ oficjalne|ekspert|wywiad|badanie] [--limit 60] [--out plik.json]
+// Użycie: node pobierz-nowosci.mjs [--dni 14] [--dostawca claude|gpt|gemini|inne] [--typ oficjalne|ekspert|wywiad|badanie|repo|hackathon] [--limit 60] [--out plik.json]
 // Kod wyjścia 1 tylko wtedy, gdy nie odpowiedziało żadne źródło.
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
@@ -76,13 +76,23 @@ export function parsujAnthropic(html) {
   return [...wynik.values()];
 }
 
+export const parsujGithub = (json) =>
+  JSON.parse(json).items.flatMap((x) => {
+    const url = bezpiecznyUrl(x.html_url), data = dzien(x.created_at);
+    return url && data ? [{ tytul: czysty(x.full_name), opis: czysty(x.description ?? "", 180), gwiazdki: Number(x.stargazers_count) || 0, url, data }] : [];
+  });
+
 // Podcasty ogólne mają `filtr` (wzorzec tytułu), kanały wideo mają `pomin` (fragment adresu, np. /shorts/).
 export const wybierz = (wpisy, { filtr, pomin }) =>
   wpisy.filter((w) => (!filtr || new RegExp(filtr, "i").test(w.tytul)) && (!pomin || !w.url.includes(pomin)));
 
 async function pobierz(zrodlo) {
-  const r = await fetch(zrodlo.url, {
-    headers: { "user-agent": "radar-porad-ai/1.0" },
+  const github = zrodlo.format === "github";
+  const adres = zrodlo.url.replace("{30dni}", dzien(Date.now() - 30 * 864e5));
+  // Token (opcjonalny, w GitHub Actions) trafia wyłącznie do api.github.com.
+  const token = github && adres.startsWith("https://api.github.com/") && process.env.GITHUB_TOKEN;
+  const r = await fetch(adres, {
+    headers: { "user-agent": "radar-porad-ai/1.0", ...(token && { authorization: "Bearer " + token }) },
     signal: AbortSignal.timeout(25_000),
   });
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -90,15 +100,16 @@ async function pobierz(zrodlo) {
   const wpisy =
     zrodlo.format === "md" ? parsujMd(t, zrodlo.strona)
     : zrodlo.format === "anthropic-html" ? parsujAnthropic(t)
+    : github ? parsujGithub(t)
     : parsujFeed(t);
   if (!wpisy.length) throw new Error("brak rozpoznanych wpisów (zmienił się format?)");
   return wybierz(wpisy, zrodlo)
-    .sort((a, b) => b.data.localeCompare(a.data))
+    .sort((a, b) => (github ? b.gwiazdki - a.gwiazdki : b.data.localeCompare(a.data)))
     .slice(0, zrodlo.limit ?? 10)
     .map((w) => ({ ...w, zrodlo: zrodlo.id, nazwa: zrodlo.nazwa, dostawca: zrodlo.dostawca, typ: zrodlo.typ }));
 }
 
-export async function zbierz({ dostawca, typ, dni, limit = 230 } = {}) {
+export async function zbierz({ dostawca, typ, dni, limit = 300 } = {}) {
   const wszystkie = JSON.parse(await readFile(new URL("./zrodla.json", import.meta.url), "utf8"));
   const zrodla = wszystkie.filter((z) => (!dostawca || z.dostawca === dostawca) && (!typ || z.typ === typ));
   if (!zrodla.length) throw new Error(`Brak źródeł dla: ${[dostawca, typ].filter(Boolean).join(", ")}`);
