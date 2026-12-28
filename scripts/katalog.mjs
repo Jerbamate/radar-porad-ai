@@ -111,6 +111,13 @@ h("gpt", "GPT-5.6", "Pulse: wsparcie zespołu reanimacyjnego", "2. miejsce w kat
 h("gemini", "Gemini", "ORION: głosowy asystent operacji robotycznych", "Główna nagroda. Chirurg pyta głosem i dostaje dane na ekranie bez odrywania rąk od pracy.", ...HG);
 h("gemini", "Gemini", "drone-copilot: sterowanie dronem w rozmowie", "Nagroda w kategorii Live Agent. Dron wykonuje polecenia głosowe, opisuje otoczenie i na bieżąco potwierdza działania.", ...HG);
 
+// Porady pokazywane na zakładce „Najważniejsze”.
+const TOP = ["Ustaw effort jawnie", "Daj polecenie, które potwierdzi wynik", "Zacznij od jednego agenta", "Pisz skille wąskie, najwyżej trzy moduły", "/clear między niezwiązanymi zadaniami", "Plugin to kod z Twoimi uprawnieniami"];
+for (const t of TOP) {
+  const x = porady.find((y) => y.tytul === t);
+  if (!x) throw new Error("Brak porady: " + t);
+  x.top = true;
+}
 const TYPY = ["oficjalne", "ekspert", "wywiad", "badanie", "hackathon"];
 const skille = [];
 // gwiazdki: przybliżone, odczytane 2026-12-28; zmiana: ostatni commit w tym dniu

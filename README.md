@@ -28,6 +28,7 @@ Statyczne pliki w `public/`, bez kroku budowania.
 
 - `public/data/nowosci.json` odświeża codziennie `.github/workflows/nowosci.yml` na podstawie `plugins/radar-ai/skills/radar-porad/scripts/zrodla.json`. Ręcznie: `npm run nowosci`.
 - `public/data/katalog.json` powstaje z `scripts/katalog.mjs` poleceniem `npm run katalog`. Ten katalog jest redagowany ręcznie i **nie** aktualizuje się sam. Data sprawdzenia jest na stronie.
+- Zakładkę „Najważniejsze” układa `public/waznosc.js` według jawnych reguł, bez modelu AI. Polecane porady wskazuje lista `TOP` w `scripts/katalog.mjs`.
 - Rodzaje źródeł: `oficjalne`, `ekspert`, `wywiad` (także wystąpienia), `badanie` (arXiv, często przed recenzją), `hackathon`, `repo` (nowe repozytoria z GitHuba, niesprawdzone).
 - Testy: `npm test`.
 

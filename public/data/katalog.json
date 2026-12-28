@@ -62,7 +62,8 @@
    "url": "https://platform.claude.com/docs/en/build-with-claude/effort",
    "wydawca": "Anthropic",
    "typ": "oficjalne",
-   "data": null
+   "data": null,
+   "top": true
   },
   {
    "kat": "prompty",
@@ -315,7 +316,8 @@
    "url": "https://code.claude.com/docs/en/best-practices",
    "wydawca": "Anthropic",
    "typ": "oficjalne",
-   "data": null
+   "data": null,
+   "top": true
   },
   {
    "kat": "kodowanie",
@@ -425,7 +427,8 @@
    "url": "https://code.claude.com/docs/en/costs",
    "wydawca": "Anthropic",
    "typ": "oficjalne",
-   "data": null
+   "data": null,
+   "top": true
   },
   {
    "kat": "koszty",
@@ -502,7 +505,8 @@
    "url": "https://code.claude.com/docs/en/plugins/security",
    "wydawca": "Anthropic",
    "typ": "oficjalne",
-   "data": null
+   "data": null,
+   "top": true
   },
   {
    "kat": "bezpieczenstwo",
@@ -568,7 +572,8 @@
    "url": "https://arxiv.org/abs/2602.12670",
    "wydawca": "SkillsBench, arXiv",
    "typ": "badanie",
-   "data": "2026-02-13"
+   "data": "2026-02-13",
+   "top": true
   },
   {
    "kat": "orkiestracja",
@@ -645,7 +650,8 @@
    "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=3527s",
    "wydawca": "Boris Cherny (58:47), Lex Fridman Podcast #507",
    "typ": "wywiad",
-   "data": "2026-12-20"
+   "data": "2026-12-20",
+   "top": true
   },
   {
    "kat": "orkiestracja",

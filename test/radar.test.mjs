@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { bezpiecznyUrl, czysty, parsujAnthropic, parsujFeed, parsujGithub, parsujMd, wybierz } from "../plugins/radar-ai/skills/radar-porad/scripts/pobierz-nowosci.mjs";
+import { najwazniejsze } from "../public/waznosc.js";
 const czytaj = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
 
 test("RSS i Atom: tytuł, adres i data", () => {
@@ -20,6 +21,13 @@ test("repozytoria z API GitHuba", () => {
   const items = [{ full_name: "a/b", description: "<b>Opis</b>", stargazers_count: 5, html_url: "https://github.com/a/b", created_at: "2026-12-20T01:00:00Z" },
     { full_name: "x/y", description: null, stargazers_count: 1, html_url: "javascript:1", created_at: "2026-12-20T01:00:00Z" }];
   assert.deepEqual(parsujGithub(JSON.stringify({ items })), [{ tytul: "a/b", opis: "Opis", gwiazdki: 5, url: "https://github.com/a/b", data: "2026-12-20" }]);
+});
+test("najważniejsze: kolejność, szum, wiek i limit na źródło", () => {
+  const w = (tytul, data = "2026-12-27", zrodlo = "a", typ = "oficjalne") => ({ tytul, data, zrodlo, typ, url: "https://a.pl" });
+  const wynik = najwazniejsze([w("v2.1.358"), w("Opening an office"), w("Introducing GPT-7"), w("Code for X can break on Y"), w("Introducing GPT-6", "2026-11-01"),
+    w("We launched A"), w("We launched B"), w("We launched C", "2026-12-27", "b")], "2026-12-28T00:00:00Z");
+  assert.deepEqual(wynik.map((x) => x.tytul), ["Code for X can break on Y", "Introducing GPT-7", "We launched A", "We launched C"]);
+  assert.equal(wynik[0].powod, "Może zepsuć działający kod");
 });
 test("filtr tytułów i pomijanie krótkich filmów", () => {
   const w = [{ tytul: "AI agents", url: "https://y.com/watch?v=1" }, { tytul: "Roman Empire", url: "https://y.com/watch?v=2" }, { tytul: "AI", url: "https://y.com/shorts/3" }];

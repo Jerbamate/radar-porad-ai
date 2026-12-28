@@ -1,3 +1,4 @@
+import { najwazniejsze } from "./waznosc.js";
 const $ = (s) => document.querySelector(s);
 const repo = $('meta[name="repo"]').content;
 const stan = { model: "", typ: "", szukaj: "" };
@@ -60,6 +61,31 @@ function skill(s) {
 
 const pusto = () => el("p", {}, "Nic nie pasuje do filtrów. Wybierz „Wszystkie”, zmień rodzaj źródła albo skróć wyszukiwane słowo.");
 
+function widokNajwazniejszych(n, kat) {
+  const wpisy = n.wpisy.filter((w) => !zGithuba(w) && pasuje(w));
+  const zmiany = najwazniejsze(wpisy.filter((w) => w.typ === "oficjalne"), n.zaktualizowano);
+  const ludzie = najwazniejsze(wpisy.filter((w) => w.typ !== "oficjalne"), n.zaktualizowano, { ile: 5, naZrodlo: 2 });
+  const repa = n.wpisy.filter((w) => w.typ === "repo" && pasuje(w)).sort((a, b) => b.gwiazdki - a.gwiazdki).slice(0, 3);
+  const porady = kat.porady.filter((p) => p.top && pasuje(p));
+  const lista = (tytul, g) => g.length ? [el("h2", {}, tytul), el("ul", { class: "lista" }, ...g.map((w) =>
+    el("li", {}, el("h3", {}, link(w.tytul, w.url)),
+      el("p", { class: "meta" }, el("span", { class: "typ" }, w.powod), ` ${w.nazwa}, ${data(w.data)}`))))] : [];
+  return [
+    el("h1", {}, "Najważniejsze teraz"),
+    el("p", { class: "wstep" }, "Skrót z ostatnich 14 dni. Najpierw to, co może zepsuć działający kod, potem nowe modele i praktyczne poradniki."),
+    el("p", { class: "meta" }, "Kolejność układa codziennie automat na podstawie tytułu, źródła i daty. Pełna lista jest w ", el("a", { href: "#nowosci" }, "Nowościach"), "."),
+    ...lista("Zmiany u producentów", zmiany),
+    ...(porady.length ? [el("h2", {}, "Porady, od których warto zacząć"), el("ul", { class: "lista" }, ...porady.map(porada))] : []),
+    ...lista("Praktycy, wywiady i badania", ludzie),
+    ...(repa.length ? [el("h2", {}, "Najpopularniejsze nowe repozytoria"), el("p", { class: "uwaga" }, "Niesprawdzone. Przejrzyj kod przed instalacją."),
+      el("ul", { class: "lista" }, ...repa.map(repozytorium))] : []),
+    ...(zmiany.length || porady.length || ludzie.length || repa.length ? [] : [pusto()]),
+  ];
+}
+
+const repozytorium = (w) => el("li", {}, el("h3", {}, link(w.tytul, w.url)), el("p", {}, w.opis || "Autor nie dodał opisu."),
+  el("p", { class: "meta" }, `Gwiazdki: ${w.gwiazdki.toLocaleString("pl-PL")}, utworzono ${data(w.data)}`));
+
 function widokNowosci(n) {
   const wpisy = n.wpisy.filter((w) => !zGithuba(w) && pasuje(w));
   const dni = Map.groupBy ? Map.groupBy(wpisy, (w) => w.data) : wpisy.reduce((m, w) => m.set(w.data, [...(m.get(w.data) ?? []), w]), new Map());
@@ -81,9 +107,7 @@ function widokRepo(n) {
   const wpisy = n.wpisy.filter((w) => zGithuba(w) && pasuje(w)).sort((a, b) => b.gwiazdki - a.gwiazdki);
   const grupa = (tytul, typ) => {
     const g = wpisy.filter((w) => w.typ === typ);
-    return g.length ? [el("h2", {}, tytul), el("ul", { class: "lista" }, ...g.map((w) => el("li", {}, el("h3", {}, link(w.tytul, w.url)),
-      el("p", {}, w.opis || "Autor nie dodał opisu."),
-      el("p", { class: "meta" }, `Gwiazdki: ${w.gwiazdki.toLocaleString("pl-PL")}, utworzono ${data(w.data)}`))))] : [];
+    return g.length ? [el("h2", {}, tytul), el("ul", { class: "lista" }, ...g.map(repozytorium))] : [];
   };
   return [
     el("h1", {}, "Nowe repozytoria"),
@@ -132,6 +156,7 @@ const json = async (u) => {
 try {
   const [kat, nowosci] = await Promise.all([json("data/katalog.json"), json("data/nowosci.json")]);
   const zakladki = [
+    { id: "najwazniejsze", nazwa: "Najważniejsze", ile: () => "", widok: () => widokNajwazniejszych(nowosci, kat) },
     { id: "nowosci", nazwa: "Nowości", ile: () => nowosci.wpisy.filter((w) => !zGithuba(w) && pasuje(w)).length, widok: () => widokNowosci(nowosci) },
     { id: "repozytoria", nazwa: "Nowe repozytoria", ile: () => nowosci.wpisy.filter((w) => zGithuba(w) && pasuje(w)).length, widok: () => widokRepo(nowosci) },
     { id: "nasze-skille", nazwa: "Gotowe skille", ile: () => NASZE.length, widok: widokNaszych },
