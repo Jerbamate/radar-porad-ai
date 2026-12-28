@@ -1,6 +1,7 @@
 const $ = (s) => document.querySelector(s);
 const repo = $('meta[name="repo"]').content;
-const stan = { model: "", szukaj: "" };
+const stan = { model: "", typ: "", szukaj: "" };
+const TYPY = { oficjalne: "Źródło oficjalne", ekspert: "Opinia praktyka", wywiad: "Wywiad lub wystąpienie", badanie: "Badanie", hackathon: "Hackathon" };
 const NAZWY = { claude: "Claude", gpt: "GPT", gemini: "Gemini", inne: "Inne" };
 
 // Treść zawsze trafia do DOM jako tekst, bo tytuły nowości pochodzą z zewnątrz.
@@ -16,15 +17,15 @@ const data = (d, opcje = { day: "numeric", month: "long", year: "numeric" }) =>
   new Date(d + "T12:00:00Z").toLocaleDateString("pl-PL", opcje);
 
 const NASZE = [
-  { nazwa: "radar-porad", opis: "Pobiera świeże wpisy z oficjalnych kanałów, otwiera źródła i wybiera najwyżej siedem zmian, które wpływają na pracę.", komenda: "/radar-ai:radar-porad claude 7" },
-  { nazwa: "badanie-ai", opis: "Dzieli pytanie między najwyżej 40 agentów na Haiku. Opus 5.6 z effort high sprawdza ich ustalenia i pisze syntezę z linkami.", komenda: "/radar-ai:badanie-ai jak pisać prompty do Opus 5.6", uwaga: "Zużywa dużo tokenów, dlatego uruchamiasz go tylko ręcznie." },
+  { nazwa: "radar-porad", opis: "Pobiera świeże wpisy z kanałów producentów, wywiadów i arXiv, otwiera źródła i wybiera najwyżej siedem zmian, które wpływają na pracę.", komenda: "/radar-ai:radar-porad claude 7" },
+  { nazwa: "badanie-ai", opis: "Dzieli pytanie między najwyżej 40 agentów na Haiku: dokumentacja, badania, wywiady i hackathony. Opus 5.6 z effort high sprawdza ich ustalenia i pisze syntezę z linkami.", komenda: "/radar-ai:badanie-ai jak pisać prompty do Opus 5.6", uwaga: "Zużywa dużo tokenów, dlatego uruchamiasz go tylko ręcznie." },
   { nazwa: "porady-modelu", opis: "Odszukuje zalecenia producenta dla wybranego modelu i pokazuje, co według nich poprawić w Twoim prompcie.", komenda: "/radar-ai:porady-modelu gemini-helium prompt.md" },
   { nazwa: "sprawdz-skill", opis: "Czyta instrukcje, skrypty i hooki cudzego skilla przed instalacją i podaje werdykt z miejscami w plikach.", komenda: "/radar-ai:sprawdz-skill https://github.com/autor/skill" },
 ];
 
 const normalizuj = (s) => s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "").replace(/ł/g, "l");
 const pasuje = (x) =>
-  (!stan.model || x.dostawca === stan.model) &&
+  (!stan.model || x.dostawca === stan.model) && (!stan.typ || x.typ === stan.typ) &&
   normalizuj(Object.values(x).filter((v) => typeof v === "string").join(" ")).includes(normalizuj(stan.szukaj.trim()));
 
 function komenda(tekst) {
@@ -41,9 +42,11 @@ function komenda(tekst) {
   return el("div", { class: "komenda" }, el("pre", { tabindex: "0" }, tekst), b);
 }
 
+const etykieta = (typ) => el("span", { class: "typ typ-" + typ }, TYPY[typ]);
+
 const porada = (p) =>
   el("li", {}, el("h3", {}, p.tytul), el("p", {}, p.tresc),
-    el("p", { class: "meta" }, `${p.model}. ${p.typ === "ekspert" ? "Opinia praktyka" : "Źródło oficjalne"}: `,
+    el("p", { class: "meta" }, `${p.model}. `, etykieta(p.typ), " ",
       link(p.wydawca, p.url), p.data ? `, ${data(p.data)}` : ""));
 
 function skill(s) {
@@ -54,20 +57,22 @@ function skill(s) {
     el("p", { class: "meta" }, fakty.filter(Boolean).join(", ")));
 }
 
-const pusto = () => el("p", {}, "Nic nie pasuje do filtrów. Wybierz „Wszystkie” albo skróć wyszukiwane słowo.");
+const pusto = () => el("p", {}, "Nic nie pasuje do filtrów. Wybierz „Wszystkie”, zmień rodzaj źródła albo skróć wyszukiwane słowo.");
 
 function widokNowosci(n) {
   const wpisy = n.wpisy.filter(pasuje);
   const dni = Map.groupBy ? Map.groupBy(wpisy, (w) => w.data) : wpisy.reduce((m, w) => m.set(w.data, [...(m.get(w.data) ?? []), w]), new Map());
   return [
     el("h1", {}, "Co nowego w modelach AI"),
-    el("p", { class: "wstep" }, `Wpisy z ${n.zrodel} kanałów producentów i uznanych praktyków. Tytuły zostają w oryginale.`),
+    el("p", { class: "wstep" }, `Wpisy z ${n.zrodel} kanałów: producenci, praktycy, wywiady i wystąpienia oraz prace z arXiv. Tytuły zostają w oryginale.`),
     el("p", { class: "meta" }, `Pobrano ${new Date(n.zaktualizowano).toLocaleString("pl-PL", { dateStyle: "long", timeStyle: "short" })}.` +
       (n.bledy.length ? ` Nie odpowiedziały: ${n.bledy.map((b) => b.zrodlo).join(", ")}.` : "")),
     ...(wpisy.length ? [...dni].map(([d, lista]) =>
       el("section", { class: "dzien" }, el("h2", {}, data(d, { day: "numeric", month: "long" })),
         el("ul", {}, ...lista.map((w) => el("li", {}, link(w.tytul, w.url),
-          el("div", { class: "meta" }, w.nazwa + (w.typ === "ekspert" ? ", opinia praktyka" : ""))))))) : [pusto()]),
+          el("div", { class: "meta" }, w.nazwa + " ", w.typ !== "oficjalne" ? etykieta(w.typ) : null,
+            // TODO(transkrypcje): gdy wpis dostanie pole `transkrypcja` z adresem, pokaż tu link.
+            w.typ === "wywiad" ? " Transkrypcja: wkrótce" : null)))))) : [pusto()]),
   ];
 }
 
@@ -131,6 +136,7 @@ try {
     $("#tresc").focus({ preventScroll: true });
   });
   $("#szukaj").addEventListener("input", (e) => { stan.szukaj = e.target.value; rysuj(); });
+  $("#typ").addEventListener("change", (e) => { stan.typ = e.target.value; rysuj(); });
   $("#modele").addEventListener("change", (e) => { stan.model = e.target.value; rysuj(); });
   rysuj();
 } catch (e) {

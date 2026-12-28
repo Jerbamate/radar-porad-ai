@@ -18,5 +18,14 @@
   {"id":"simonw","nazwa":"Simon Willison","dostawca":"inne","typ":"ekspert","format":"feed","url":"https://simonwillison.net/atom/everything/"},
   {"id":"latent-space","nazwa":"Latent Space","dostawca":"inne","typ":"ekspert","format":"feed","limit":6,"url":"https://www.latent.space/feed"},
   {"id":"hamel","nazwa":"Hamel Husain","dostawca":"inne","typ":"ekspert","format":"feed","limit":5,"url":"https://hamel.dev/index.xml"},
-  {"id":"eugeneyan","nazwa":"Eugene Yan","dostawca":"inne","typ":"ekspert","format":"feed","limit":5,"url":"https://eugeneyan.com/rss/"}
+  {"id":"eugeneyan","nazwa":"Eugene Yan","dostawca":"inne","typ":"ekspert","format":"feed","limit":5,"url":"https://eugeneyan.com/rss/"},
+  {"id":"yt-claude","nazwa":"Claude na YouTube","dostawca":"claude","typ":"oficjalne","format":"feed","limit":6,"pomin":"/shorts/","url":"https://www.youtube.com/feeds/videos.xml?channel_id=UCV03SRZXJEz-hchIAogeJOg"},
+  {"id":"yt-anthropic","nazwa":"Anthropic na YouTube","dostawca":"claude","typ":"oficjalne","format":"feed","limit":5,"pomin":"/shorts/","url":"https://www.youtube.com/feeds/videos.xml?channel_id=UCrDwWp7EBBv4NwvScIpBDOA"},
+  {"id":"yt-openai","nazwa":"OpenAI na YouTube","dostawca":"gpt","typ":"oficjalne","format":"feed","limit":5,"pomin":"/shorts/","url":"https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A"},
+  {"id":"yt-deepmind","nazwa":"Google DeepMind na YouTube","dostawca":"gemini","typ":"oficjalne","format":"feed","limit":5,"pomin":"/shorts/","url":"https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A"},
+  {"id":"ai-engineer","nazwa":"AI Engineer: wystąpienia","dostawca":"inne","typ":"wywiad","format":"feed","limit":8,"pomin":"/shorts/","url":"https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA"},
+  {"id":"yt-latent-space","nazwa":"Latent Space: rozmowy","dostawca":"inne","typ":"wywiad","format":"feed","limit":6,"pomin":"/shorts/","url":"https://www.youtube.com/feeds/videos.xml?channel_id=UCxBcwypKK-W3GHd_RZ9FZrQ"},
+  {"id":"dwarkesh","nazwa":"Dwarkesh Podcast","dostawca":"inne","typ":"wywiad","format":"feed","limit":6,"filtr":"\\bAI\\b|\\bAIs\\b|\\bLLMs?\\b|agent|Claude|Anthropic|OpenAI|Gemini|GPT|programming|pretraining|\\bRL\\b","url":"https://www.dwarkesh.com/feed"},
+  {"id":"lex-fridman","nazwa":"Lex Fridman Podcast","dostawca":"inne","typ":"wywiad","format":"feed","limit":4,"filtr":"\\bAI\\b|\\bAIs\\b|\\bLLMs?\\b|agent|Claude|Anthropic|OpenAI|Gemini|GPT|programming|pretraining|\\bRL\\b","url":"https://lexfridman.com/feed/podcast/"},
+  {"id":"arxiv","nazwa":"arXiv: agenci i promptowanie","dostawca":"inne","typ":"badanie","format":"feed","limit":12,"url":"https://export.arxiv.org/api/query?search_query=%28cat:cs.CL+OR+cat:cs.AI+OR+cat:cs.SE%29+AND+%28ti:%22prompt+engineering%22+OR+ti:%22coding+agents%22+OR+ti:%22multi-agent%22+OR+ti:%22agent+skills%22+OR+ti:%22context+engineering%22%29&sortBy=submittedDate&sortOrder=descending&max_results=15"}
 ]

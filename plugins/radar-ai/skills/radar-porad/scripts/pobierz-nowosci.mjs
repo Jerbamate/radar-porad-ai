@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Pobiera nowości z zaufanych źródeł (zrodla.json). Node 20+, bez zależności.
-// Użycie: node pobierz-nowosci.mjs [--dni 14] [--dostawca claude|gpt|gemini|inne] [--limit 60] [--out plik.json]
+// Użycie: node pobierz-nowosci.mjs [--dni 14] [--dostawca claude|gpt|gemini|inne] [--typ oficjalne|ekspert|wywiad|badanie] [--limit 60] [--out plik.json]
 // Kod wyjścia 1 tylko wtedy, gdy nie odpowiedziało żadne źródło.
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
@@ -76,6 +76,10 @@ export function parsujAnthropic(html) {
   return [...wynik.values()];
 }
 
+// Podcasty ogólne mają `filtr` (wzorzec tytułu), kanały wideo mają `pomin` (fragment adresu, np. /shorts/).
+export const wybierz = (wpisy, { filtr, pomin }) =>
+  wpisy.filter((w) => (!filtr || new RegExp(filtr, "i").test(w.tytul)) && (!pomin || !w.url.includes(pomin)));
+
 async function pobierz(zrodlo) {
   const r = await fetch(zrodlo.url, {
     headers: { "user-agent": "radar-porad-ai/1.0" },
@@ -88,16 +92,16 @@ async function pobierz(zrodlo) {
     : zrodlo.format === "anthropic-html" ? parsujAnthropic(t)
     : parsujFeed(t);
   if (!wpisy.length) throw new Error("brak rozpoznanych wpisów (zmienił się format?)");
-  return wpisy
+  return wybierz(wpisy, zrodlo)
     .sort((a, b) => b.data.localeCompare(a.data))
     .slice(0, zrodlo.limit ?? 10)
     .map((w) => ({ ...w, zrodlo: zrodlo.id, nazwa: zrodlo.nazwa, dostawca: zrodlo.dostawca, typ: zrodlo.typ }));
 }
 
-export async function zbierz({ dostawca, dni, limit = 150 } = {}) {
+export async function zbierz({ dostawca, typ, dni, limit = 230 } = {}) {
   const wszystkie = JSON.parse(await readFile(new URL("./zrodla.json", import.meta.url), "utf8"));
-  const zrodla = wszystkie.filter((z) => !dostawca || z.dostawca === dostawca);
-  if (!zrodla.length) throw new Error(`Nieznany dostawca: ${dostawca}`);
+  const zrodla = wszystkie.filter((z) => (!dostawca || z.dostawca === dostawca) && (!typ || z.typ === typ));
+  if (!zrodla.length) throw new Error(`Brak źródeł dla: ${[dostawca, typ].filter(Boolean).join(", ")}`);
   const wyniki = await Promise.allSettled(zrodla.map(pobierz));
   const jutro = dzien(Date.now() + 864e5);
   const od = dni ? dzien(Date.now() - dni * 864e5) : "";
@@ -122,7 +126,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     return i > 0 ? process.argv[i + 1] : undefined;
   };
   const liczba = (n) => (arg(n) === undefined ? undefined : Number(arg(n)));
-  const wynik = await zbierz({ dostawca: arg("dostawca"), dni: liczba("dni"), limit: liczba("limit") });
+  const wynik = await zbierz({ dostawca: arg("dostawca"), typ: arg("typ"), dni: liczba("dni"), limit: liczba("limit") });
   for (const b of wynik.bledy) console.error(`Źródło ${b.zrodlo}: ${b.blad}`);
   if (wynik.bledy.length === wynik.zrodel) {
     console.error("Żadne źródło nie odpowiedziało, nic nie zapisuję.");

@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
-import { bezpiecznyUrl, czysty, parsujAnthropic, parsujFeed, parsujMd } from "../plugins/radar-ai/skills/radar-porad/scripts/pobierz-nowosci.mjs";
+import { bezpiecznyUrl, czysty, parsujAnthropic, parsujFeed, parsujMd, wybierz } from "../plugins/radar-ai/skills/radar-porad/scripts/pobierz-nowosci.mjs";
 const czytaj = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
 
 test("RSS i Atom: tytuł, adres i data", () => {
@@ -15,6 +15,11 @@ test("odrzuca adresy inne niż https i wpisy bez daty", () => {
   assert.equal(bezpiecznyUrl("http://a.pl"), null);
   assert.deepEqual(parsujFeed(`<item><title>x</title><link>javascript:alert(1)</link><pubDate>Tue, 22 Dec 2026 12:00:42 GMT</pubDate></item>`), []);
   assert.deepEqual(parsujFeed(`<item><title>x</title><link>https://a.pl</link></item>`), []);
+});
+test("filtr tytułów i pomijanie krótkich filmów", () => {
+  const w = [{ tytul: "AI agents", url: "https://y.com/watch?v=1" }, { tytul: "Roman Empire", url: "https://y.com/watch?v=2" }, { tytul: "AI", url: "https://y.com/shorts/3" }];
+  assert.deepEqual(wybierz(w, { filtr: "\\bAI\\b", pomin: "/shorts/" }), [w[0]]);
+  assert.equal(wybierz(w, {}).length, 3);
 });
 test("czyści znaczniki i błędne encje", () => {
   assert.equal(czysty("&lt;b&gt;Hej&lt;/b&gt; &#8217; &#99999999;"), "Hej ’");
@@ -31,6 +36,7 @@ test("Anthropic Engineering: osadzony JSON", () => {
 test("dane strony są kompletne", () => {
   const k = JSON.parse(czytaj("public/data/katalog.json")), n = JSON.parse(czytaj("public/data/nowosci.json"));
   for (const c of k.kategorie) assert.ok([...k.porady, ...k.skille].some((x) => x.kat === c.id), c.id);
+  for (const t of ["oficjalne", "ekspert", "wywiad", "badanie", "hackathon"]) assert.ok(k.porady.some((x) => x.typ === t), t);
   assert.ok(n.wpisy.length > 20);
   for (const w of n.wpisy) assert.ok(w.url.startsWith("https://") && /^\d{4}-\d\d-\d\d$/.test(w.data) && w.tytul);
 });

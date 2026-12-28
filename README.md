@@ -28,6 +28,17 @@ Statyczne pliki w `public/`, bez kroku budowania.
 
 - `public/data/nowosci.json` odświeża codziennie `.github/workflows/nowosci.yml` na podstawie `plugins/radar-ai/skills/radar-porad/scripts/zrodla.json`. Ręcznie: `npm run nowosci`.
 - `public/data/katalog.json` powstaje z `scripts/katalog.mjs` poleceniem `npm run katalog`. Ten katalog jest redagowany ręcznie i **nie** aktualizuje się sam. Data sprawdzenia jest na stronie.
+- Rodzaje źródeł: `oficjalne`, `ekspert`, `wywiad` (także wystąpienia), `badanie` (arXiv, często przed recenzją), `hackathon` (tylko w katalogu).
 - Testy: `npm test`.
+
+## Transkrypcje: do podłączenia
+
+Jeszcze niezaimplementowane. Wywiady są w Nowościach jako linki z dopiskiem „Transkrypcja: wkrótce”. Miejsca do zmiany znajdziesz poleceniem `git grep "TODO(transkrypcje)"`:
+
+- `public/app.js`: link do transkrypcji przy wpisie, który ma pole `transkrypcja`
+- `plugins/radar-ai/agents/syntetyk.md`: narzędzie do transkrypcji w badaniu
+- `scripts/katalog.mjs`: porady z kolejnych wywiadów, z osobą i minutą nagrania
+
+Uwaga: `npm run nowosci` codziennie nadpisuje `nowosci.json`, więc pole `transkrypcja` musi dodawać skrypt pobierający, nie ręczna edycja.
 
 Opisy cudzych skilli powstały na podstawie ich dokumentacji. Nie są audytem bezpieczeństwa.

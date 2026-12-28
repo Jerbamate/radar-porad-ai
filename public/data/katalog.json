@@ -45,6 +45,11 @@
    "id": "bezpieczenstwo",
    "nazwa": "Bezpieczeństwo",
    "opis": "Co sprawdzić, zanim zainstalujesz cudzy kod."
+  },
+  {
+   "id": "hackathony",
+   "nazwa": "Hackathony",
+   "opis": "Nagrodzone projekty i to, czego uczą. Wygrana pokazuje dobry pomysł, nie dowodzi, że metoda działa wszędzie."
   }
  ],
  "porady": [
@@ -531,6 +536,259 @@
    "wydawca": "Cisco",
    "typ": "oficjalne",
    "data": null
+  },
+  {
+   "kat": "skille",
+   "dostawca": "inne",
+   "model": "Agenci programistyczni",
+   "tytul": "Wpisz do AGENTS.md tylko to, czego agent nie zgadnie",
+   "tresc": "W tym badaniu pliki kontekstowe na ogół nie zwiększały skuteczności, a podnosiły koszt średnio o ponad 20%. Agenci stosowali się do instrukcji, ale opisy repozytorium nie pomagały. Zostaw nietypowe zasady projektu.",
+   "url": "https://arxiv.org/abs/2602.11988",
+   "wydawca": "Gloaguen i in., arXiv",
+   "typ": "badanie",
+   "data": "2026-02-12"
+  },
+  {
+   "kat": "koszty",
+   "dostawca": "inne",
+   "model": "Agenci programistyczni",
+   "tytul": "Zmierz efekt AGENTS.md u siebie",
+   "tresc": "Badania się różnią. Tutaj, na 124 pull requestach, plik AGENTS.md wiązał się z medianą czasu niższą o 28,6% i zużyciem tokenów wyjściowych niższym o 16,6%. Inna praca wykazała wzrost kosztu, więc porównaj oba warianty na swoich zadaniach.",
+   "url": "https://arxiv.org/abs/2601.20404",
+   "wydawca": "arXiv",
+   "typ": "badanie",
+   "data": "2026-01-28"
+  },
+  {
+   "kat": "skille",
+   "dostawca": "inne",
+   "model": "18 konfiguracji modeli i narzędzi",
+   "tytul": "Pisz skille wąskie, najwyżej trzy moduły",
+   "tresc": "W SkillsBench dobrze przygotowane skille podniosły średnią zdawalność z 33,9% do 50,5%. Skupione skille wypadły lepiej niż duże zestawy, a mniejszy model ze skillem potrafił dorównać większemu bez niego.",
+   "url": "https://arxiv.org/abs/2602.12670",
+   "wydawca": "SkillsBench, arXiv",
+   "typ": "badanie",
+   "data": "2026-02-13"
+  },
+  {
+   "kat": "orkiestracja",
+   "dostawca": "inne",
+   "model": "Trzy rodziny modeli",
+   "tytul": "Dziel między agentów tylko zadania podzielne",
+   "tresc": "Wobec jednego agenta wynik zmieniał się od +80,8% w podzielnej analizie finansowej do −70% w planowaniu krok po kroku. Układy bez centralnej weryfikacji częściej przenosiły błędy dalej.",
+   "url": "https://arxiv.org/abs/2512.08296",
+   "wydawca": "Towards a Science of Scaling Agent Systems, arXiv",
+   "typ": "badanie",
+   "data": "2025-12-09"
+  },
+  {
+   "kat": "orkiestracja",
+   "dostawca": "inne",
+   "model": "Qwen3, DeepSeek-R1-Distill-Llama, Gemini 2.5",
+   "tytul": "Porównuj agentów przy tym samym budżecie tokenów",
+   "tresc": "Przy równej liczbie tokenów rozumowania jeden agent dorównywał zespołowi lub go wyprzedzał w pytaniach wymagających łączenia faktów. Część przewagi zespołów wynika z większego zużycia.",
+   "url": "https://arxiv.org/abs/2604.02460",
+   "wydawca": "Tran i Kiela, arXiv",
+   "typ": "badanie",
+   "data": "2026-04-02"
+  },
+  {
+   "kat": "bezpieczenstwo",
+   "dostawca": "inne",
+   "model": "Agent Skills",
+   "tytul": "Wynik skanera nie zastąpi przeglądu",
+   "tresc": "Najlepszy z badanych skanerów używanych przez katalogi skilli przepuścił 4,9% złośliwych, a błędnie oznaczył 17,8% bezpiecznych.",
+   "url": "https://arxiv.org/abs/2611.30913",
+   "wydawca": "arXiv",
+   "typ": "badanie",
+   "data": "2026-11-23"
+  },
+  {
+   "kat": "bezpieczenstwo",
+   "dostawca": "inne",
+   "model": "Agent Skills",
+   "tytul": "Porównaj opis skilla z tym, co robi kod",
+   "tresc": "W rejestrze OpenClaw 80% z 49 943 skilli miało co najmniej jedną rozbieżność między opisem a działaniem. Większość to niedopatrzenia autorów, nie zła wola.",
+   "url": "https://arxiv.org/abs/2605.11770",
+   "wydawca": "arXiv",
+   "typ": "badanie",
+   "data": "2026-05-12"
+  },
+  {
+   "kat": "bezpieczenstwo",
+   "dostawca": "inne",
+   "model": "Agenci programistyczni",
+   "tytul": "Uważaj na „nie pytaj ponownie”",
+   "tresc": "Autorzy pokazali, że zgoda wydana na niewinne działanie może objąć podobne, ale szkodliwe. Zatwierdzaj wąskie polecenia, a przy cudzym skillu przeczytaj też dołączone skrypty.",
+   "url": "https://arxiv.org/abs/2510.26328",
+   "wydawca": "arXiv",
+   "typ": "badanie",
+   "data": "2025-10-30"
+  },
+  {
+   "kat": "kodowanie",
+   "dostawca": "inne",
+   "model": "Czołowe modele",
+   "tytul": "Skanuj kod, nawet gdy prosisz o bezpieczny",
+   "tresc": "Mimo wyraźnej prośby o bezpieczny kod modele tworzyły wykrywalne podatności średnio w 23% przypadków, na 250 zwykłych zadaniach.",
+   "url": "https://arxiv.org/abs/2605.08382",
+   "wydawca": "SecureForge, arXiv",
+   "typ": "badanie",
+   "data": "2026-05-08"
+  },
+  {
+   "kat": "orkiestracja",
+   "dostawca": "claude",
+   "model": "Claude Code",
+   "tytul": "Zacznij od jednego agenta",
+   "tresc": "Większość problemów nie zyskuje na dokładaniu agentów. Pomagają przy pracy, którą da się zrównoleglić, np. migracji dużego kodu, a zysk to często czas, nie jakość.",
+   "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=3527s",
+   "wydawca": "Boris Cherny (58:47), Lex Fridman Podcast #507",
+   "typ": "wywiad",
+   "data": "2026-12-20"
+  },
+  {
+   "kat": "orkiestracja",
+   "dostawca": "claude",
+   "model": "Claude",
+   "tytul": "Zanim dodasz agentów, każ jednemu pracować dalej",
+   "tresc": "Według Cherny’ego jeden agent poproszony po skończeniu o dalszą próbę daje zwykle podobny wynik jak system wielu agentów.",
+   "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=3693s",
+   "wydawca": "Boris Cherny (1:01:33), Lex Fridman Podcast #507",
+   "typ": "wywiad",
+   "data": "2026-12-20"
+  },
+  {
+   "kat": "orkiestracja",
+   "dostawca": "claude",
+   "model": "Claude",
+   "tytul": "Daj agentom różną wiedzę, nie tylko różne zadania",
+   "tresc": "Przy bardzo szerokich problemach pomaga osobny kontekst: każdy agent dostaje własne skille i instrukcje, których razem nie zmieściłoby jedno okno.",
+   "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=3705s",
+   "wydawca": "Katelyn Lesse (1:01:45), Lex Fridman Podcast #507",
+   "typ": "wywiad",
+   "data": "2026-12-20"
+  },
+  {
+   "kat": "kodowanie",
+   "dostawca": "claude",
+   "model": "Claude Code, Opus 5 i nowsze",
+   "tytul": "Po zmianie modelu usuń zbędne instrukcje",
+   "tresc": "Zespół Claude Code przy Opus 5 usunął ok. 80% system promptu, a Cherny od dawna nie używa trybu planowania. Sprawdź, które Twoje obejścia nowszy model już zastępuje.",
+   "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=4117s",
+   "wydawca": "Boris Cherny (1:08:37), Lex Fridman Podcast #507",
+   "typ": "wywiad",
+   "data": "2026-12-20"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "claude",
+   "model": "Opus 4.6",
+   "tytul": "CrossBeam: poprawki do pozwoleń na budowę",
+   "tresc": "1. miejsce. Równoległe subagenty czytają dokumenty, a potem każdą poprawkę dostaje osobny agent. Autor, prawnik, zlecał Claude Code także napisanie testów. Pomysł do przejęcia: jeden agent na jedną odrębną sprawę.",
+   "url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+   "wydawca": "Built with Opus 4.6, Anthropic",
+   "typ": "hackathon",
+   "data": "2026-04-20"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "claude",
+   "model": "Opus 4.6",
+   "tytul": "Elisa: programowanie z klocków dla dzieci",
+   "tresc": "2. miejsce. Użytkownik układa specyfikację z bloków, planista zamienia ją na graf zadań, a agenci piszą kod. Pomysł do przejęcia: najpierw specyfikacja, potem podział pracy.",
+   "url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+   "wydawca": "Built with Opus 4.6, Anthropic",
+   "typ": "hackathon",
+   "data": "2026-04-20"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "claude",
+   "model": "Opus 4.6",
+   "tytul": "TARA: ocena dróg z kamery samochodowej",
+   "tresc": "Nagroda „Keep Thinking”. Model analizuje klatki nagrania, a system składa z nich raport techniczny i ekonomiczny. Według autora praca trwająca tygodnie zajmuje pięć godzin.",
+   "url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+   "wydawca": "Built with Opus 4.6, Anthropic",
+   "typ": "hackathon",
+   "data": "2026-04-20"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "claude",
+   "model": "Opus 4.6",
+   "tytul": "Conductr: wirtualny zespół muzyczny",
+   "tresc": "Nagroda za kreatywność. Dźwięk generuje silnik w C co 15 ms, a Claude zmienia tylko aranżację. Pomysł do przejęcia: nie każ modelowi robić tego, co wymaga stałego tempa.",
+   "url": "https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon",
+   "wydawca": "Built with Opus 4.6, Anthropic",
+   "typ": "hackathon",
+   "data": "2026-04-20"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "gpt",
+   "model": "GPT-5.6",
+   "tytul": "Sentinel: kontrola serwerów MCP",
+   "tresc": "2. miejsce w narzędziach dla programistów. Łączy analizę statyczną, ocenę modelu i próby w Dockerze. Autor podkreśla, że trudniejsze od promptu było ograniczenie modelu: schematy i zakaz powoływania się na nieistniejący kod.",
+   "url": "https://developers.openai.com/blog/build-week-winners",
+   "wydawca": "OpenAI Build Week",
+   "typ": "hackathon",
+   "data": "2026-08-25"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "gpt",
+   "model": "GPT-5.6",
+   "tytul": "Echo Canvas: projektowanie dźwięku w przestrzeni",
+   "tresc": "1. miejsce w narzędziach dla programistów. Model pomaga tworzyć i objaśniać sceny w ścisłym schemacie, a geometrię i akustykę liczy zwykły kod.",
+   "url": "https://developers.openai.com/blog/build-week-winners",
+   "wydawca": "OpenAI Build Week",
+   "typ": "hackathon",
+   "data": "2026-08-25"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "gpt",
+   "model": "GPT-5.6",
+   "tytul": "veTriage: kolejka pacjentów u weterynarza",
+   "tresc": "1. miejsce w kategorii praca. Weterynarka bez doświadczenia w kodowaniu przełożyła swoją wiedzę na narzędzie, które prowadzi wywiad, ale nie podejmuje decyzji medycznej.",
+   "url": "https://developers.openai.com/blog/build-week-winners",
+   "wydawca": "OpenAI Build Week",
+   "typ": "hackathon",
+   "data": "2026-08-25"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "gpt",
+   "model": "GPT-5.6",
+   "tytul": "Pulse: wsparcie zespołu reanimacyjnego",
+   "tresc": "2. miejsce w kategorii praca, prototyp badawczy. Model rozumie chaotyczną mowę, przebieg śledzi sprawdzalny kod, a przy niejasnych danych zespół musi potwierdzić.",
+   "url": "https://developers.openai.com/blog/build-week-winners",
+   "wydawca": "OpenAI Build Week",
+   "typ": "hackathon",
+   "data": "2026-08-25"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "gemini",
+   "model": "Gemini",
+   "tytul": "ORION: głosowy asystent operacji robotycznych",
+   "tresc": "Główna nagroda. Chirurg pyta głosem i dostaje dane na ekranie bez odrywania rąk od pracy.",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/winners-and-highlights-of-the-gemini-live-agent-challenge",
+   "wydawca": "Gemini Live Agent Challenge, Google",
+   "typ": "hackathon",
+   "data": "2026-05-16"
+  },
+  {
+   "kat": "hackathony",
+   "dostawca": "gemini",
+   "model": "Gemini",
+   "tytul": "drone-copilot: sterowanie dronem w rozmowie",
+   "tresc": "Nagroda w kategorii Live Agent. Dron wykonuje polecenia głosowe, opisuje otoczenie i na bieżąco potwierdza działania.",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/winners-and-highlights-of-the-gemini-live-agent-challenge",
+   "wydawca": "Gemini Live Agent Challenge, Google",
+   "typ": "hackathon",
+   "data": "2026-05-16"
   }
  ],
  "skille": [

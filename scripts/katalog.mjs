@@ -14,6 +14,7 @@ const kategorie = [
   ["koszty", "Koszty i kontekst", "Mniej tokenów na start sesji i na każdą wiadomość."],
   ["skille", "Tworzenie skilli", "Szukanie gotowych skilli i pisanie własnych."],
   ["bezpieczenstwo", "Bezpieczeństwo", "Co sprawdzić, zanim zainstalujesz cudzy kod."],
+  ["hackathony", "Hackathony", "Nagrodzone projekty i to, czego uczą. Wygrana pokazuje dobry pomysł, nie dowodzi, że metoda działa wszędzie."],
 ].map(([id, nazwa, opis]) => ({ id, nazwa, opis }));
 
 const porady = [];
@@ -73,6 +74,44 @@ p("bezpieczenstwo", "claude", "Claude Code", "Przeczytaj hooki, .mcp.json i bin/
 p("bezpieczenstwo", "claude", "Claude Code", "Wyłącz autoaktualizację niepewnych źródeł", "Sprawdzone pliki mogą zmienić się w tle. Przy włączonej autoaktualizacji Twoja wcześniejsza kontrola traci ważność.", CC + "plugins/security", "Anthropic");
 p("bezpieczenstwo", "inne", "Dowolny agent", "Czysty skan nie oznacza bezpieczeństwa", "Skaner traktuj jako jeden z sygnałów i czytaj kod ryzykownych skilli. Nie uruchamiaj serwerów MCP z nieznanej konfiguracji tylko po to, żeby je sprawdzić.", "https://github.com/cisco-ai-defense/skill-scanner", "Cisco");
 
+// Badania naukowe. Część to preprinty przed recenzją.
+const AX = "https://arxiv.org/abs/", AG = "Agenci programistyczni";
+p("skille", "inne", AG, "Wpisz do AGENTS.md tylko to, czego agent nie zgadnie", "W tym badaniu pliki kontekstowe na ogół nie zwiększały skuteczności, a podnosiły koszt średnio o ponad 20%. Agenci stosowali się do instrukcji, ale opisy repozytorium nie pomagały. Zostaw nietypowe zasady projektu.", AX + "2602.11988", "Gloaguen i in., arXiv", "badanie", "2026-02-12");
+p("koszty", "inne", AG, "Zmierz efekt AGENTS.md u siebie", "Badania się różnią. Tutaj, na 124 pull requestach, plik AGENTS.md wiązał się z medianą czasu niższą o 28,6% i zużyciem tokenów wyjściowych niższym o 16,6%. Inna praca wykazała wzrost kosztu, więc porównaj oba warianty na swoich zadaniach.", AX + "2601.20404", "arXiv", "badanie", "2026-01-28");
+p("skille", "inne", "18 konfiguracji modeli i narzędzi", "Pisz skille wąskie, najwyżej trzy moduły", "W SkillsBench dobrze przygotowane skille podniosły średnią zdawalność z 33,9% do 50,5%. Skupione skille wypadły lepiej niż duże zestawy, a mniejszy model ze skillem potrafił dorównać większemu bez niego.", AX + "2602.12670", "SkillsBench, arXiv", "badanie", "2026-02-13");
+p("orkiestracja", "inne", "Trzy rodziny modeli", "Dziel między agentów tylko zadania podzielne", "Wobec jednego agenta wynik zmieniał się od +80,8% w podzielnej analizie finansowej do −70% w planowaniu krok po kroku. Układy bez centralnej weryfikacji częściej przenosiły błędy dalej.", AX + "2512.08296", "Towards a Science of Scaling Agent Systems, arXiv", "badanie", "2025-12-09");
+p("orkiestracja", "inne", "Qwen3, DeepSeek-R1-Distill-Llama, Gemini 2.5", "Porównuj agentów przy tym samym budżecie tokenów", "Przy równej liczbie tokenów rozumowania jeden agent dorównywał zespołowi lub go wyprzedzał w pytaniach wymagających łączenia faktów. Część przewagi zespołów wynika z większego zużycia.", AX + "2604.02460", "Tran i Kiela, arXiv", "badanie", "2026-04-02");
+p("bezpieczenstwo", "inne", "Agent Skills", "Wynik skanera nie zastąpi przeglądu", "Najlepszy z badanych skanerów używanych przez katalogi skilli przepuścił 4,9% złośliwych, a błędnie oznaczył 17,8% bezpiecznych.", AX + "2611.30913", "arXiv", "badanie", "2026-11-23");
+p("bezpieczenstwo", "inne", "Agent Skills", "Porównaj opis skilla z tym, co robi kod", "W rejestrze OpenClaw 80% z 49 943 skilli miało co najmniej jedną rozbieżność między opisem a działaniem. Większość to niedopatrzenia autorów, nie zła wola.", AX + "2605.11770", "arXiv", "badanie", "2026-05-12");
+p("bezpieczenstwo", "inne", AG, "Uważaj na „nie pytaj ponownie”", "Autorzy pokazali, że zgoda wydana na niewinne działanie może objąć podobne, ale szkodliwe. Zatwierdzaj wąskie polecenia, a przy cudzym skillu przeczytaj też dołączone skrypty.", AX + "2510.26328", "arXiv", "badanie", "2025-10-30");
+p("kodowanie", "inne", "Czołowe modele", "Skanuj kod, nawet gdy prosisz o bezpieczny", "Mimo wyraźnej prośby o bezpieczny kod modele tworzyły wykrywalne podatności średnio w 23% przypadków, na 250 zwykłych zadaniach.", AX + "2605.08382", "SecureForge, arXiv", "badanie", "2026-05-08");
+
+// Wywiady. Link prowadzi do minuty, w której pada wypowiedź.
+// TODO(transkrypcje): kolejne wywiady dojdą po podłączeniu gotowych transkrypcji (README, sekcja „Transkrypcje”).
+const LEX = "https://www.youtube.com/watch?v=Ghu6Od2nCuA&t=";
+const w = (kat, model, tytul, tresc, sek, kto) => p(kat, "claude", model, tytul, tresc, LEX + sek + "s", kto + ", Lex Fridman Podcast #507", "wywiad", "2026-12-20");
+w("orkiestracja", "Claude Code", "Zacznij od jednego agenta", "Większość problemów nie zyskuje na dokładaniu agentów. Pomagają przy pracy, którą da się zrównoleglić, np. migracji dużego kodu, a zysk to często czas, nie jakość.", 3527, "Boris Cherny (58:47)");
+w("orkiestracja", "Claude", "Zanim dodasz agentów, każ jednemu pracować dalej", "Według Cherny’ego jeden agent poproszony po skończeniu o dalszą próbę daje zwykle podobny wynik jak system wielu agentów.", 3693, "Boris Cherny (1:01:33)");
+w("orkiestracja", "Claude", "Daj agentom różną wiedzę, nie tylko różne zadania", "Przy bardzo szerokich problemach pomaga osobny kontekst: każdy agent dostaje własne skille i instrukcje, których razem nie zmieściłoby jedno okno.", 3705, "Katelyn Lesse (1:01:45)");
+w("kodowanie", "Claude Code, Opus 5 i nowsze", "Po zmianie modelu usuń zbędne instrukcje", "Zespół Claude Code przy Opus 5 usunął ok. 80% system promptu, a Cherny od dawna nie używa trybu planowania. Sprawdź, które Twoje obejścia nowszy model już zastępuje.", 4117, "Boris Cherny (1:08:37)");
+
+// Hackathony
+const h = (dostawca, model, tytul, tresc, url, wydawca, data) => p("hackathony", dostawca, model, tytul, tresc, url, wydawca, "hackathon", data);
+const HC = ["https://claude.com/resources/articles/meet-the-winners-of-our-built-with-opus-4-6-claude-code-hackathon", "Built with Opus 4.6, Anthropic", "2026-04-20"];
+const HO = ["https://developers.openai.com/blog/build-week-winners", "OpenAI Build Week", "2026-08-25"];
+const HG = ["https://cloud.google.com/blog/topics/developers-practitioners/winners-and-highlights-of-the-gemini-live-agent-challenge", "Gemini Live Agent Challenge, Google", "2026-05-16"];
+h("claude", "Opus 4.6", "CrossBeam: poprawki do pozwoleń na budowę", "1. miejsce. Równoległe subagenty czytają dokumenty, a potem każdą poprawkę dostaje osobny agent. Autor, prawnik, zlecał Claude Code także napisanie testów. Pomysł do przejęcia: jeden agent na jedną odrębną sprawę.", ...HC);
+h("claude", "Opus 4.6", "Elisa: programowanie z klocków dla dzieci", "2. miejsce. Użytkownik układa specyfikację z bloków, planista zamienia ją na graf zadań, a agenci piszą kod. Pomysł do przejęcia: najpierw specyfikacja, potem podział pracy.", ...HC);
+h("claude", "Opus 4.6", "TARA: ocena dróg z kamery samochodowej", "Nagroda „Keep Thinking”. Model analizuje klatki nagrania, a system składa z nich raport techniczny i ekonomiczny. Według autora praca trwająca tygodnie zajmuje pięć godzin.", ...HC);
+h("claude", "Opus 4.6", "Conductr: wirtualny zespół muzyczny", "Nagroda za kreatywność. Dźwięk generuje silnik w C co 15 ms, a Claude zmienia tylko aranżację. Pomysł do przejęcia: nie każ modelowi robić tego, co wymaga stałego tempa.", ...HC);
+h("gpt", "GPT-5.6", "Sentinel: kontrola serwerów MCP", "2. miejsce w narzędziach dla programistów. Łączy analizę statyczną, ocenę modelu i próby w Dockerze. Autor podkreśla, że trudniejsze od promptu było ograniczenie modelu: schematy i zakaz powoływania się na nieistniejący kod.", ...HO);
+h("gpt", "GPT-5.6", "Echo Canvas: projektowanie dźwięku w przestrzeni", "1. miejsce w narzędziach dla programistów. Model pomaga tworzyć i objaśniać sceny w ścisłym schemacie, a geometrię i akustykę liczy zwykły kod.", ...HO);
+h("gpt", "GPT-5.6", "veTriage: kolejka pacjentów u weterynarza", "1. miejsce w kategorii praca. Weterynarka bez doświadczenia w kodowaniu przełożyła swoją wiedzę na narzędzie, które prowadzi wywiad, ale nie podejmuje decyzji medycznej.", ...HO);
+h("gpt", "GPT-5.6", "Pulse: wsparcie zespołu reanimacyjnego", "2. miejsce w kategorii praca, prototyp badawczy. Model rozumie chaotyczną mowę, przebieg śledzi sprawdzalny kod, a przy niejasnych danych zespół musi potwierdzić.", ...HO);
+h("gemini", "Gemini", "ORION: głosowy asystent operacji robotycznych", "Główna nagroda. Chirurg pyta głosem i dostaje dane na ekranie bez odrywania rąk od pracy.", ...HG);
+h("gemini", "Gemini", "drone-copilot: sterowanie dronem w rozmowie", "Nagroda w kategorii Live Agent. Dron wykonuje polecenia głosowe, opisuje otoczenie i na bieżąco potwierdza działania.", ...HG);
+
+const TYPY = ["oficjalne", "ekspert", "wywiad", "badanie", "hackathon"];
 const skille = [];
 // gwiazdki: przybliżone, odczytane 2026-12-28; zmiana: ostatni commit w tym dniu
 const s = (kat, dostawca, repo, nazwa, opis, komenda, uwaga, gwiazdki, licencja, zmiana, oficjalny = false, sciezka = "") =>
@@ -111,6 +150,7 @@ s("bezpieczenstwo", "inne", "cisco-ai-defense/skill-scanner", "Cisco Skill Scann
 s("bezpieczenstwo", "inne", "NVIDIA/skillspector", "SkillSpector", "Ocenia ryzyko skilli Claude Code, Codex i MCP oraz podaje werdykt.", "uv tool install --python 3.13 skillspector", "Analiza modelem jest domyślnie włączona, wyłącza ją --no-llm.", "31 tys.", "Apache-2.0", "2026-12-18");
 
 const kat = new Set(kategorie.map((k) => k.id));
+for (const x of porady) if (!TYPY.includes(x.typ)) throw new Error("Nieznany typ: " + x.typ);
 for (const x of [...porady, ...skille]) {
   if (!kat.has(x.kat)) throw new Error("Nieznana kategoria: " + x.kat);
   if (!["claude", "gpt", "gemini", "inne"].includes(x.dostawca)) throw new Error("Nieznany dostawca: " + x.dostawca);

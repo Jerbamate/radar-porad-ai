@@ -1,6 +1,6 @@
 {
- "zaktualizowano": "2026-12-28T00:13:45.732Z",
- "zrodel": 20,
+ "zaktualizowano": "2026-12-28T00:28:30.416Z",
+ "zrodel": 29,
  "bledy": [],
  "wpisy": [
   {
@@ -76,6 +76,15 @@
    "typ": "ekspert"
   },
   {
+   "tytul": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "url": "https://www.youtube.com/watch?v=ftEec0Ein6E",
+   "data": "2026-12-26",
+   "zrodlo": "yt-latent-space",
+   "nazwa": "Latent Space: rozmowy",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
    "tytul": "Pelican brass band Christmas carols",
    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
    "data": "2026-12-25",
@@ -146,6 +155,132 @@
    "nazwa": "Latent Space",
    "dostawca": "inne",
    "typ": "ekspert"
+  },
+  {
+   "tytul": "Get the most out of GPT-6.3 Astra",
+   "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+   "data": "2026-12-24",
+   "zrodlo": "yt-openai",
+   "nazwa": "OpenAI na YouTube",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "url": "https://www.youtube.com/watch?v=-qR0XiuQCDo",
+   "data": "2026-12-24",
+   "zrodlo": "yt-latent-space",
+   "nazwa": "Latent Space: rozmowy",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+   "url": "https://arxiv.org/abs/2612.41435v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+   "url": "https://arxiv.org/abs/2612.41406v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+   "url": "https://arxiv.org/abs/2612.41320v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "url": "https://arxiv.org/abs/2612.41291v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents",
+   "url": "https://arxiv.org/abs/2612.41217v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate",
+   "url": "https://arxiv.org/abs/2612.41017v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
+   "url": "https://arxiv.org/abs/2612.41014v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Coordinated Denoising Stabilizes Cooperation in Diffusion Multi-Agent Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.40912v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+   "url": "https://arxiv.org/abs/2612.40654v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+   "url": "https://arxiv.org/abs/2612.40577v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+   "url": "https://arxiv.org/abs/2612.40565v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Smooth Joint Importance Weight Clipping for Off-Policy Multi-Agent Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2612.40390v1",
+   "data": "2026-12-24",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
   },
   {
    "tytul": "v2.1.357",
@@ -227,6 +362,15 @@
    "nazwa": "Latent Space",
    "dostawca": "inne",
    "typ": "ekspert"
+  },
+  {
+   "tytul": "Holiday Fireplace with dots",
+   "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+   "data": "2026-12-23",
+   "zrodlo": "yt-openai",
+   "nazwa": "OpenAI na YouTube",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
   },
   {
    "tytul": "Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics…",
@@ -362,6 +506,51 @@
    "nazwa": "Latent Space",
    "dostawca": "inne",
    "typ": "ekspert"
+  },
+  {
+   "tytul": "Why is AI moving so fast?",
+   "url": "https://www.youtube.com/watch?v=a3H2yuIFMCg",
+   "data": "2026-12-22",
+   "zrodlo": "yt-claude",
+   "nazwa": "Claude na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Jared Kaplan and Dianne Penn: Building for the next model",
+   "url": "https://www.youtube.com/watch?v=pApih-JI1hE",
+   "data": "2026-12-22",
+   "zrodlo": "yt-claude",
+   "nazwa": "Claude na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Create live music videos with Skydive",
+   "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+   "data": "2026-12-22",
+   "zrodlo": "yt-openai",
+   "nazwa": "OpenAI na YouTube",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+   "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+   "data": "2026-12-22",
+   "zrodlo": "yt-openai",
+   "nazwa": "OpenAI na YouTube",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "What's new in ChatGPT for Financial Services",
+   "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+   "data": "2026-12-22",
+   "zrodlo": "yt-openai",
+   "nazwa": "OpenAI na YouTube",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
   },
   {
    "tytul": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Ama…",
@@ -508,12 +697,57 @@
    "typ": "oficjalne"
   },
   {
+   "tytul": "Mike Krieger x David Rosenthal: What's next for startups",
+   "url": "https://www.youtube.com/watch?v=YacP2xlzrlY",
+   "data": "2026-12-21",
+   "zrodlo": "yt-claude",
+   "nazwa": "Claude na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+   "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+   "data": "2026-12-21",
+   "zrodlo": "yt-latent-space",
+   "nazwa": "Latent Space: rozmowy",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "Two 20-year-olds are building robots to replant forests",
+   "url": "https://www.youtube.com/watch?v=Z3VhrZJ2M3Q",
+   "data": "2026-12-20",
+   "zrodlo": "yt-claude",
+   "nazwa": "Claude na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "#507 – Anthropic, Claude, Claude Code, AI Agents & the Future of Programming",
+   "url": "https://lexfridman.com/boris-cherny-katelyn-lesse/?utm_source=rss&utm_medium=rss&utm_campaign=boris-cherny-katelyn-lesse",
+   "data": "2026-12-20",
+   "zrodlo": "lex-fridman",
+   "nazwa": "Lex Fridman Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
    "tytul": "GPT-6.3 Astra for Developers",
    "url": "https://www.youtube.com/watch?v=rULRmRt6UT0",
    "data": "2026-12-19",
    "zrodlo": "openai-dev",
    "nazwa": "OpenAI Developers",
    "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Everything new in Claude this month",
+   "url": "https://www.youtube.com/watch?v=KM40iaIkzPY",
+   "data": "2026-12-19",
+   "zrodlo": "yt-claude",
+   "nazwa": "Claude na YouTube",
+   "dostawca": "claude",
    "typ": "oficjalne"
   },
   {
@@ -560,6 +794,24 @@
    "nazwa": "Hugging Face Blog",
    "dostawca": "inne",
    "typ": "oficjalne"
+  },
+  {
+   "tytul": "Running agents across Uber",
+   "url": "https://www.youtube.com/watch?v=H7RaHot-U7s",
+   "data": "2026-12-18",
+   "zrodlo": "yt-claude",
+   "nazwa": "Claude na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "url": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
+   "data": "2026-12-18",
+   "zrodlo": "yt-latent-space",
+   "nazwa": "Latent Space: rozmowy",
+   "dostawca": "inne",
+   "typ": "wywiad"
   },
   {
    "tytul": "Codex CLI Release: 0.179.0",
@@ -652,6 +904,69 @@
    "typ": "ekspert"
   },
   {
+   "tytul": "The latest from our biology team",
+   "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+   "data": "2026-12-17",
+   "zrodlo": "yt-anthropic",
+   "nazwa": "Anthropic na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Introducing Claude Conjectures",
+   "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+   "data": "2026-12-17",
+   "zrodlo": "yt-anthropic",
+   "nazwa": "Anthropic na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "A look back at AI in 2026 with Hannah Fry",
+   "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+   "data": "2026-12-17",
+   "zrodlo": "yt-deepmind",
+   "nazwa": "Google DeepMind na YouTube",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Swap genres & restyle tracks | How to with Lyria 4 (Ep.3)",
+   "url": "https://www.youtube.com/watch?v=aCTQE97erXo",
+   "data": "2026-12-17",
+   "zrodlo": "yt-deepmind",
+   "nazwa": "Google DeepMind na YouTube",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+   "url": "https://www.youtube.com/watch?v=ENfIOhcxbWg",
+   "data": "2026-12-17",
+   "zrodlo": "ai-engineer",
+   "nazwa": "AI Engineer: wystąpienia",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
+   "data": "2026-12-17",
+   "zrodlo": "yt-latent-space",
+   "nazwa": "Latent Space: rozmowy",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+   "url": "https://www.youtube.com/watch?v=2AP6Cdi0Csk",
+   "data": "2026-12-17",
+   "zrodlo": "yt-latent-space",
+   "nazwa": "Latent Space: rozmowy",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
    "tytul": "Gemini Live 1 (gemini-live-1) generally available (GA): Released Gemini Live 1, our production real-time conversational audio and video model on both the Free and Paid tiers. Serves on both the Live Interactions API (We…",
    "url": "https://ai.google.dev/gemini-api/docs/changelog",
    "data": "2026-12-16",
@@ -722,6 +1037,51 @@
    "nazwa": "Hugging Face Blog",
    "dostawca": "inne",
    "typ": "oficjalne"
+  },
+  {
+   "tytul": "Edit stems & extend tracks | How to with Lyria 4 (Ep. 2)",
+   "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
+   "data": "2026-12-16",
+   "zrodlo": "yt-deepmind",
+   "nazwa": "Google DeepMind na YouTube",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Build a track with audio & edit lyrics | How to with Lyria 4 (Ep. 1)",
+   "url": "https://www.youtube.com/watch?v=kqsnjxIbCTg",
+   "data": "2026-12-16",
+   "zrodlo": "yt-deepmind",
+   "nazwa": "Google DeepMind na YouTube",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "url": "https://www.youtube.com/watch?v=gDcIGyv1BKI",
+   "data": "2026-12-16",
+   "zrodlo": "yt-deepmind",
+   "nazwa": "Google DeepMind na YouTube",
+   "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+   "url": "https://www.youtube.com/watch?v=d9EXwn1Eshs",
+   "data": "2026-12-16",
+   "zrodlo": "ai-engineer",
+   "nazwa": "AI Engineer: wystąpienia",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+   "url": "https://www.youtube.com/watch?v=5jxA7FRxFso",
+   "data": "2026-12-16",
+   "zrodlo": "ai-engineer",
+   "nazwa": "AI Engineer: wystąpienia",
+   "dostawca": "inne",
+   "typ": "wywiad"
   },
   {
    "tytul": "docs: update PR review notebooks and require claude-agent-sdk 0.2.192…",
@@ -850,6 +1210,24 @@
    "typ": "oficjalne"
   },
   {
+   "tytul": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+   "url": "https://www.youtube.com/watch?v=bQp756z71R0",
+   "data": "2026-12-15",
+   "zrodlo": "ai-engineer",
+   "nazwa": "AI Engineer: wystąpienia",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
+   "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
+   "data": "2026-12-15",
+   "zrodlo": "ai-engineer",
+   "nazwa": "AI Engineer: wystąpienia",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
    "tytul": "Chat and Work are now in one place",
    "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-14-chat-and-work",
    "data": "2026-12-14",
@@ -866,6 +1244,33 @@
    "nazwa": "Codex: changelog",
    "dostawca": "gpt",
    "typ": "oficjalne"
+  },
+  {
+   "tytul": "Multiplayer Software Factories — Patrick Debois, Tessl",
+   "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
+   "data": "2026-12-14",
+   "zrodlo": "ai-engineer",
+   "nazwa": "AI Engineer: wystąpienia",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "Do it All with Devin — Charlie Meyer & Giovanni D'Antonio, Cognition",
+   "url": "https://www.youtube.com/watch?v=G5HSZdJKzCQ",
+   "data": "2026-12-14",
+   "zrodlo": "ai-engineer",
+   "nazwa": "AI Engineer: wystąpienia",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+   "url": "https://www.youtube.com/watch?v=TqWEJhxcWzk",
+   "data": "2026-12-13",
+   "zrodlo": "ai-engineer",
+   "nazwa": "AI Engineer: wystąpienia",
+   "dostawca": "inne",
+   "typ": "wywiad"
   },
   {
    "tytul": "Codex CLI Release: 0.177.4",
@@ -901,6 +1306,24 @@
    "zrodlo": "deepmind",
    "nazwa": "Google DeepMind",
    "dostawca": "gemini",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "What could AI help us discover?",
+   "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+   "data": "2026-12-11",
+   "zrodlo": "yt-anthropic",
+   "nazwa": "Anthropic na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Welcome to Anthropic",
+   "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+   "data": "2026-12-11",
+   "zrodlo": "yt-anthropic",
+   "nazwa": "Anthropic na YouTube",
+   "dostawca": "claude",
    "typ": "oficjalne"
   },
   {
@@ -985,6 +1408,15 @@
    "typ": "oficjalne"
   },
   {
+   "tytul": "Anthropic & OpenAI should release their secret internal models",
+   "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+   "data": "2026-12-02",
+   "zrodlo": "dwarkesh",
+   "nazwa": "Dwarkesh Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
    "tytul": "Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, an…",
    "url": "https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6",
    "data": "2026-12-01",
@@ -1003,6 +1435,15 @@
    "typ": "oficjalne"
   },
   {
+   "tytul": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+   "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+   "data": "2026-12-01",
+   "zrodlo": "lex-fridman",
+   "nazwa": "Lex Fridman Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
    "tytul": "Introducing Mistral Multimodal Embed",
    "url": "https://mistral.ai/news/mistral-multimodal-embed/",
    "data": "2026-11-30",
@@ -1010,6 +1451,15 @@
    "nazwa": "Mistral",
    "dostawca": "inne",
    "typ": "oficjalne"
+  },
+  {
+   "tytul": "AI researchers debate what we should do next – Daniel Kokotajlo and Ege Erdil",
+   "url": "https://www.dwarkesh.com/p/daniel-kokotajlo-ege-erdil",
+   "data": "2026-11-27",
+   "zrodlo": "dwarkesh",
+   "nazwa": "Dwarkesh Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
   },
   {
    "tytul": "Migrating our Messages API to Rust",
@@ -1039,6 +1489,15 @@
    "typ": "oficjalne"
   },
   {
+   "tytul": "The making of Anthropic",
+   "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+   "data": "2026-11-19",
+   "zrodlo": "yt-anthropic",
+   "nazwa": "Anthropic na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
    "tytul": "Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.p…",
    "url": "https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
    "data": "2026-11-16",
@@ -1048,6 +1507,15 @@
    "typ": "oficjalne"
   },
   {
+   "tytul": "Paul Christiano – We could be 12 months away from AIs that can overthrow the government",
+   "url": "https://www.dwarkesh.com/p/paul-christiano-2",
+   "data": "2026-11-16",
+   "zrodlo": "dwarkesh",
+   "nazwa": "Dwarkesh Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
    "tytul": "Update docx, pptx, xlsx, and pdf skills (#2217)",
    "url": "https://github.com/anthropics/skills/commit/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064",
    "data": "2026-11-14",
@@ -1055,6 +1523,15 @@
    "nazwa": "anthropics/skills: zmiany",
    "dostawca": "claude",
    "typ": "oficjalne"
+  },
+  {
+   "tytul": "The avalanche that hit math is coming for AI development",
+   "url": "https://www.dwarkesh.com/p/rsi",
+   "data": "2026-11-13",
+   "zrodlo": "dwarkesh",
+   "nazwa": "Dwarkesh Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
   },
   {
    "tytul": "The components of agent memory",
@@ -1091,6 +1568,15 @@
    "nazwa": "Cursor: changelog",
    "dostawca": "inne",
    "typ": "oficjalne"
+  },
+  {
+   "tytul": "The benchmark where AIs have to lie to win",
+   "url": "https://www.dwarkesh.com/p/clocktower",
+   "data": "2026-11-05",
+   "zrodlo": "dwarkesh",
+   "nazwa": "Dwarkesh Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
   },
   {
    "tytul": "fix(registry): remove duplicate agent security review entry (#958)",
@@ -1136,6 +1622,15 @@
    "nazwa": "Mistral",
    "dostawca": "inne",
    "typ": "oficjalne"
+  },
+  {
+   "tytul": "#503 – AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory",
+   "url": "https://lexfridman.com/math-ai-crisis/?utm_source=rss&utm_medium=rss&utm_campaign=math-ai-crisis",
+   "data": "2026-10-26",
+   "zrodlo": "lex-fridman",
+   "nazwa": "Lex Fridman Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
   },
   {
    "tytul": "Agent SDK",
@@ -1190,6 +1685,24 @@
    "nazwa": "Hamel Husain",
    "dostawca": "inne",
    "typ": "ekspert"
+  },
+  {
+   "tytul": "Noam Brown – Agent swarms, alignment, & recursive self-improvement",
+   "url": "https://www.dwarkesh.com/p/noam-brown",
+   "data": "2026-09-17",
+   "zrodlo": "dwarkesh",
+   "nazwa": "Dwarkesh Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "#501 – DHH: Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux",
+   "url": "https://lexfridman.com/dhh-2/?utm_source=rss&utm_medium=rss&utm_campaign=dhh-2",
+   "data": "2026-08-26",
+   "zrodlo": "lex-fridman",
+   "nazwa": "Lex Fridman Podcast",
+   "dostawca": "inne",
+   "typ": "wywiad"
   },
   {
    "tytul": "AI Product Engineering Notes",
