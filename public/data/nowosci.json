@@ -1,8 +1,17 @@
 {
- "zaktualizowano": "2026-12-30T12:54:35.050Z",
+ "zaktualizowano": "2026-12-31T13:13:12.450Z",
  "zrodel": 33,
  "bledy": [],
  "wpisy": [
+  {
+   "tytul": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "data": "2026-12-31",
+   "zrodlo": "latent-space",
+   "nazwa": "Latent Space",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
   {
    "tytul": "Quoting Helen Toner",
    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
@@ -31,6 +40,15 @@
    "typ": "ekspert"
   },
   {
+   "tytul": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "data": "2026-12-30",
+   "zrodlo": "latent-space",
+   "nazwa": "Latent Space",
+   "dostawca": "inne",
+   "typ": "ekspert"
+  },
+  {
    "tytul": "[AINews] AI Engineer Europe: the Major Themes of 2027",
    "url": "https://latent.space/p/ainews-gemini-4-breach/",
    "data": "2026-12-30",
@@ -38,6 +56,82 @@
    "nazwa": "Latent Space",
    "dostawca": "inne",
    "typ": "ekspert"
+  },
+  {
+   "tytul": "Preserving Japanese woodworking with Claude",
+   "url": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
+   "data": "2026-12-30",
+   "zrodlo": "yt-claude",
+   "nazwa": "Claude na YouTube",
+   "dostawca": "claude",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "Preview iOS apps in Codex Cloud",
+   "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+   "data": "2026-12-30",
+   "zrodlo": "yt-openai",
+   "nazwa": "OpenAI na YouTube",
+   "dostawca": "gpt",
+   "typ": "oficjalne"
+  },
+  {
+   "tytul": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "url": "https://www.youtube.com/watch?v=RlczppXDDs8",
+   "data": "2026-12-30",
+   "zrodlo": "yt-latent-space",
+   "nazwa": "Latent Space: rozmowy",
+   "dostawca": "inne",
+   "typ": "wywiad"
+  },
+  {
+   "tytul": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+   "url": "https://arxiv.org/abs/2612.49102v1",
+   "data": "2026-12-30",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Beyond Model Selection: Collaborative Metacontrol for Cost-Efficient Coding Agents",
+   "url": "https://arxiv.org/abs/2612.47866v1",
+   "data": "2026-12-30",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems",
+   "url": "https://arxiv.org/abs/2612.47747v1",
+   "data": "2026-12-30",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
+  },
+  {
+   "tytul": "DeadInternetStudios/wet-pixels",
+   "opis": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+   "gwiazdki": 3332,
+   "url": "https://github.com/DeadInternetStudios/wet-pixels",
+   "data": "2026-12-30",
+   "zrodlo": "gh-claude-code",
+   "nazwa": "GitHub: temat claude-code",
+   "dostawca": "claude",
+   "typ": "repo"
+  },
+  {
+   "tytul": "xraymemory/shrooms.md",
+   "opis": "LOG IN, TURN ON, FREAK OUT",
+   "gwiazdki": 893,
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "data": "2026-12-30",
+   "zrodlo": "gh-agent-skills",
+   "nazwa": "GitHub: temat agent-skills",
+   "dostawca": "inne",
+   "typ": "repo"
   },
   {
    "tytul": "60 of our biggest announcements in 2026",
@@ -92,6 +186,15 @@
    "nazwa": "Latent Space: rozmowy",
    "dostawca": "inne",
    "typ": "wywiad"
+  },
+  {
+   "tytul": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+   "url": "https://arxiv.org/abs/2612.47304v1",
+   "data": "2026-12-29",
+   "zrodlo": "arxiv",
+   "nazwa": "arXiv: agenci i promptowanie",
+   "dostawca": "inne",
+   "typ": "badanie"
   },
   {
    "tytul": "RealCodeBench: Bridging the Gap Between Coding Agent Benchmarks and Real-World Experience",
@@ -166,26 +269,6 @@
    "typ": "badanie"
   },
   {
-   "tytul": "AgenticOps: Accepting the Work of Coding Agents on Evidence, Not Agreement",
-   "url": "https://arxiv.org/abs/2612.45715v1",
-   "data": "2026-12-29",
-   "zrodlo": "arxiv",
-   "nazwa": "arXiv: agenci i promptowanie",
-   "dostawca": "inne",
-   "typ": "badanie"
-  },
-  {
-   "tytul": "andrew-babo/gflow4ai",
-   "opis": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-   "gwiazdki": 2132,
-   "url": "https://github.com/andrew-babo/gflow4ai",
-   "data": "2026-12-29",
-   "zrodlo": "gh-mcp",
-   "nazwa": "GitHub: temat mcp",
-   "dostawca": "inne",
-   "typ": "repo"
-  },
-  {
    "tytul": "6 ways to stick to your 2027 resolutions with Search",
    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
    "data": "2026-12-28",
@@ -211,44 +294,6 @@
    "nazwa": "AI Engineer: wystąpienia",
    "dostawca": "inne",
    "typ": "wywiad"
-  },
-  {
-   "tytul": "GhostRepo: Benchmarking Repository Reconstruction from Coding-Agent Sessions",
-   "url": "https://arxiv.org/abs/2612.45632v1",
-   "data": "2026-12-28",
-   "zrodlo": "arxiv",
-   "nazwa": "arXiv: agenci i promptowanie",
-   "dostawca": "inne",
-   "typ": "badanie"
-  },
-  {
-   "tytul": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
-   "url": "https://arxiv.org/abs/2612.45560v1",
-   "data": "2026-12-28",
-   "zrodlo": "arxiv",
-   "nazwa": "arXiv: agenci i promptowanie",
-   "dostawca": "inne",
-   "typ": "badanie"
-  },
-  {
-   "tytul": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-   "url": "https://arxiv.org/abs/2612.45484v1",
-   "data": "2026-12-28",
-   "zrodlo": "arxiv",
-   "nazwa": "arXiv: agenci i promptowanie",
-   "dostawca": "inne",
-   "typ": "badanie"
-  },
-  {
-   "tytul": "farrashaykar/not-just-x",
-   "opis": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
-   "gwiazdki": 663,
-   "url": "https://github.com/farrashaykar/not-just-x",
-   "data": "2026-12-28",
-   "zrodlo": "gh-agent-skills",
-   "nazwa": "GitHub: temat agent-skills",
-   "dostawca": "inne",
-   "typ": "repo"
   },
   {
    "tytul": "Dedicated cryptanalysis safeguards for Gemini",
@@ -316,15 +361,6 @@
    "typ": "ekspert"
   },
   {
-   "tytul": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-   "url": "https://latent.space/p/goodfire-2/",
-   "data": "2026-12-26",
-   "zrodlo": "latent-space",
-   "nazwa": "Latent Space",
-   "dostawca": "inne",
-   "typ": "ekspert"
-  },
-  {
    "tytul": "2026 Year in Review",
    "url": "https://eugeneyan.com/writing/2026-review",
    "data": "2026-12-26",
@@ -363,7 +399,7 @@
   {
    "tytul": "context-dot-dev/blood-browser",
    "opis": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-   "gwiazdki": 5240,
+   "gwiazdki": 5734,
    "url": "https://github.com/context-dot-dev/blood-browser",
    "data": "2026-12-25",
    "zrodlo": "gh-mcp",
@@ -390,15 +426,6 @@
    "typ": "oficjalne"
   },
   {
-   "tytul": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-   "url": "https://latent.space/p/greptile/",
-   "data": "2026-12-24",
-   "zrodlo": "latent-space",
-   "nazwa": "Latent Space",
-   "dostawca": "inne",
-   "typ": "ekspert"
-  },
-  {
    "tytul": "Get the most out of GPT-6.3 Astra",
    "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
    "data": "2026-12-24",
@@ -415,17 +442,6 @@
    "nazwa": "Latent Space: rozmowy",
    "dostawca": "inne",
    "typ": "wywiad"
-  },
-  {
-   "tytul": "adaptyteam/paywall-expert",
-   "opis": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-   "gwiazdki": 1273,
-   "url": "https://github.com/adaptyteam/paywall-expert",
-   "data": "2026-12-24",
-   "zrodlo": "gh-claude-code",
-   "nazwa": "GitHub: temat claude-code",
-   "dostawca": "claude",
-   "typ": "repo"
   },
   {
    "tytul": "fr-hydrocarbon/formbridge",
@@ -495,7 +511,7 @@
   {
    "tytul": "LiteLoaderCC/LiteloaderCC",
    "opis": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-   "gwiazdki": 3276,
+   "gwiazdki": 3493,
    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
    "data": "2026-12-23",
    "zrodlo": "gh-claude-code",
@@ -675,18 +691,9 @@
    "typ": "oficjalne"
   },
   {
-   "tytul": "What's new in ChatGPT for Financial Services",
-   "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
-   "data": "2026-12-22",
-   "zrodlo": "yt-openai",
-   "nazwa": "OpenAI na YouTube",
-   "dostawca": "gpt",
-   "typ": "oficjalne"
-  },
-  {
    "tytul": "realMatthewhsu/folkbench-mcp",
    "opis": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价…",
-   "gwiazdki": 909,
+   "gwiazdki": 1044,
    "url": "https://github.com/realMatthewhsu/folkbench-mcp",
    "data": "2026-12-22",
    "zrodlo": "gh-agent-skills",
@@ -870,7 +877,7 @@
   {
    "tytul": "pingdotgg/t3os",
    "opis": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-   "gwiazdki": 1875,
+   "gwiazdki": 2004,
    "url": "https://github.com/pingdotgg/t3os",
    "data": "2026-12-21",
    "zrodlo": "gh-claude-code",
@@ -982,15 +989,6 @@
    "typ": "oficjalne"
   },
   {
-   "tytul": "Running agents across Uber",
-   "url": "https://www.youtube.com/watch?v=H7RaHot-U7s",
-   "data": "2026-12-18",
-   "zrodlo": "yt-claude",
-   "nazwa": "Claude na YouTube",
-   "dostawca": "claude",
-   "typ": "oficjalne"
-  },
-  {
    "tytul": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
    "url": "https://www.youtube.com/watch?v=5AC_gIAjrtg",
    "data": "2026-12-18",
@@ -1002,7 +1000,7 @@
   {
    "tytul": "Bndrwe/bob",
    "opis": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
-   "gwiazdki": 5112,
+   "gwiazdki": 5367,
    "url": "https://github.com/Bndrwe/bob",
    "data": "2026-12-18",
    "zrodlo": "gh-mcp",
@@ -1146,15 +1144,6 @@
    "typ": "wywiad"
   },
   {
-   "tytul": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-   "url": "https://www.youtube.com/watch?v=SX1e13JPYvA",
-   "data": "2026-12-17",
-   "zrodlo": "yt-latent-space",
-   "nazwa": "Latent Space: rozmowy",
-   "dostawca": "inne",
-   "typ": "wywiad"
-  },
-  {
    "tytul": "xStanler/stanler-skills",
    "opis": "My agent skill pack: 48 picked skills for Claude Code, Codex, Cursor and Gemini CLI, in groups you choose and modes you switch (project, hackathon, planning, video). One-command i…",
    "gwiazdki": 1,
@@ -1285,7 +1274,7 @@
   {
    "tytul": "TiElixir/blender-anything",
    "opis": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-   "gwiazdki": 2836,
+   "gwiazdki": 2888,
    "url": "https://github.com/TiElixir/blender-anything",
    "data": "2026-12-16",
    "zrodlo": "gh-claude-code",
@@ -1296,7 +1285,7 @@
   {
    "tytul": "xuliang2024/lowb",
    "opis": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscripti…",
-   "gwiazdki": 1510,
+   "gwiazdki": 1520,
    "url": "https://github.com/xuliang2024/lowb",
    "data": "2026-12-16",
    "zrodlo": "gh-claude-code",
@@ -1413,18 +1402,9 @@
    "typ": "wywiad"
   },
   {
-   "tytul": "Warning: This Pull Request Contains Graphic Content — Stephen Chin & Cassandra Chin",
-   "url": "https://www.youtube.com/watch?v=8DEN90VhnRo",
-   "data": "2026-12-15",
-   "zrodlo": "ai-engineer",
-   "nazwa": "AI Engineer: wystąpienia",
-   "dostawca": "inne",
-   "typ": "wywiad"
-  },
-  {
    "tytul": "lymvista/DeskDive",
    "opis": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
-   "gwiazdki": 7207,
+   "gwiazdki": 7421,
    "url": "https://github.com/lymvista/DeskDive",
    "data": "2026-12-15",
    "zrodlo": "gh-claude-code",
@@ -1435,7 +1415,7 @@
   {
    "tytul": "walidboulanouar/freefall",
    "opis": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-   "gwiazdki": 47414,
+   "gwiazdki": 48081,
    "url": "https://github.com/walidboulanouar/freefall",
    "data": "2026-12-15",
    "zrodlo": "gh-mcp",
@@ -1462,18 +1442,9 @@
    "typ": "oficjalne"
   },
   {
-   "tytul": "Multiplayer Software Factories — Patrick Debois, Tessl",
-   "url": "https://www.youtube.com/watch?v=jff02Et8VvA",
-   "data": "2026-12-14",
-   "zrodlo": "ai-engineer",
-   "nazwa": "AI Engineer: wystąpienia",
-   "dostawca": "inne",
-   "typ": "wywiad"
-  },
-  {
    "tytul": "nexu-io/opentv",
    "opis": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Code…",
-   "gwiazdki": 2911,
+   "gwiazdki": 2964,
    "url": "https://github.com/nexu-io/opentv",
    "data": "2026-12-14",
    "zrodlo": "gh-claude-code",
@@ -1513,7 +1484,7 @@
   {
    "tytul": "hejingzhouai/geminidock",
    "opis": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via…",
-   "gwiazdki": 1478,
+   "gwiazdki": 1500,
    "url": "https://github.com/hejingzhouai/geminidock",
    "data": "2026-12-12",
    "zrodlo": "gh-claude-code",
@@ -1524,7 +1495,7 @@
   {
    "tytul": "flowith-ai/awesome-gpt-6.3-astra",
    "opis": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included…",
-   "gwiazdki": 1176,
+   "gwiazdki": 1188,
    "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
    "data": "2026-12-12",
    "zrodlo": "gh-agent-skills",
@@ -1573,7 +1544,7 @@
   {
    "tytul": "fournarin/claymation",
    "opis": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent.",
-   "gwiazdki": 2026,
+   "gwiazdki": 2168,
    "url": "https://github.com/fournarin/claymation",
    "data": "2026-12-11",
    "zrodlo": "gh-claude-code",
@@ -1584,7 +1555,7 @@
   {
    "tytul": "Intelfy-Co/virality-skills",
    "opis": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-   "gwiazdki": 760,
+   "gwiazdki": 766,
    "url": "https://github.com/Intelfy-Co/virality-skills",
    "data": "2026-12-11",
    "zrodlo": "gh-agent-skills",
@@ -1635,7 +1606,7 @@
   {
    "tytul": "O2eg/prompt-and-agent-engineering",
    "opis": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code r…",
-   "gwiazdki": 1684,
+   "gwiazdki": 1680,
    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
    "data": "2026-12-10",
    "zrodlo": "gh-agent-skills",
@@ -1646,7 +1617,7 @@
   {
    "tytul": "Jonnyhlkw/muse-xkit",
    "opis": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
-   "gwiazdki": 870,
+   "gwiazdki": 893,
    "url": "https://github.com/Jonnyhlkw/muse-xkit",
    "data": "2026-12-10",
    "zrodlo": "gh-agent-skills",
@@ -1657,7 +1628,7 @@
   {
    "tytul": "future-agi/omega",
    "opis": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-   "gwiazdki": 7934,
+   "gwiazdki": 8356,
    "url": "https://github.com/future-agi/omega",
    "data": "2026-12-10",
    "zrodlo": "gh-mcp",
@@ -1677,7 +1648,7 @@
   {
    "tytul": "Misakago/langcore-live2d-studio",
    "opis": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-   "gwiazdki": 4279,
+   "gwiazdki": 4306,
    "url": "https://github.com/Misakago/langcore-live2d-studio",
    "data": "2026-12-09",
    "zrodlo": "gh-agent-skills",
@@ -1688,7 +1659,7 @@
   {
    "tytul": "maobao-ai/banana3-25d-parallax",
    "opis": "Turn ONE flat image into a 60fps 2.5D parallax reel with Nano Banana 3 native RGBA layers, Original Pixel Grafting (SSIM-verified), 6.3x multiprocess renderer & 5 camera presets.",
-   "gwiazdki": 1443,
+   "gwiazdki": 1447,
    "url": "https://github.com/maobao-ai/banana3-25d-parallax",
    "data": "2026-12-09",
    "zrodlo": "gh-agent-skills",
@@ -1699,7 +1670,7 @@
   {
    "tytul": "Jaksenc/icon-design",
    "opis": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
-   "gwiazdki": 1199,
+   "gwiazdki": 1210,
    "url": "https://github.com/Jaksenc/icon-design",
    "data": "2026-12-09",
    "zrodlo": "gh-agent-skills",
@@ -1710,7 +1681,7 @@
   {
    "tytul": "erkamyaman/sleepytoken",
    "opis": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-   "gwiazdki": 2971,
+   "gwiazdki": 3008,
    "url": "https://github.com/erkamyaman/sleepytoken",
    "data": "2026-12-08",
    "zrodlo": "gh-claude-code",
@@ -1730,7 +1701,7 @@
   {
    "tytul": "mirabase/mirabase",
    "opis": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted con…",
-   "gwiazdki": 2115,
+   "gwiazdki": 2187,
    "url": "https://github.com/mirabase/mirabase",
    "data": "2026-12-07",
    "zrodlo": "gh-claude-code",
@@ -1752,7 +1723,7 @@
   {
    "tytul": "doorlessai/explainer-video",
    "opis": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for C…",
-   "gwiazdki": 7861,
+   "gwiazdki": 8163,
    "url": "https://github.com/doorlessai/explainer-video",
    "data": "2026-12-06",
    "zrodlo": "gh-claude-code",
@@ -1794,7 +1765,7 @@
   {
    "tytul": "NVlabs/nanolize",
    "opis": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
-   "gwiazdki": 4576,
+   "gwiazdki": 4712,
    "url": "https://github.com/NVlabs/nanolize",
    "data": "2026-12-04",
    "zrodlo": "gh-claude-code",
@@ -1825,7 +1796,7 @@
   {
    "tytul": "EL4CTEO/rust-blender-mcp",
    "opis": "Blender MCP, in Rust. 20x faster tool calls.",
-   "gwiazdki": 1841,
+   "gwiazdki": 1855,
    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
    "data": "2026-12-03",
    "zrodlo": "gh-claude-code",
@@ -1836,7 +1807,7 @@
   {
    "tytul": "hridaya423/kelvin",
    "opis": "PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.",
-   "gwiazdki": 1299,
+   "gwiazdki": 1653,
    "url": "https://github.com/hridaya423/kelvin",
    "data": "2026-12-03",
    "zrodlo": "gh-claude-code",
@@ -1847,7 +1818,7 @@
   {
    "tytul": "DeadInternetStudios/unslop-godot",
    "opis": "Find broken GDScript and scene connections in Godot 4. Test fixes in a copy of your game with Codex, Claude Code or Cursor",
-   "gwiazdki": 1351,
+   "gwiazdki": 1358,
    "url": "https://github.com/DeadInternetStudios/unslop-godot",
    "data": "2026-12-03",
    "zrodlo": "gh-agent-skills",
@@ -1892,20 +1863,9 @@
    "typ": "wywiad"
   },
   {
-   "tytul": "boracomet/go-anything",
-   "opis": "Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and…",
-   "gwiazdki": 588,
-   "url": "https://github.com/boracomet/go-anything",
-   "data": "2026-12-02",
-   "zrodlo": "gh-agent-skills",
-   "nazwa": "GitHub: temat agent-skills",
-   "dostawca": "inne",
-   "typ": "repo"
-  },
-  {
    "tytul": "wrong-nebula/sculta",
    "opis": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-   "gwiazdki": 42260,
+   "gwiazdki": 42911,
    "url": "https://github.com/wrong-nebula/sculta",
    "data": "2026-12-02",
    "zrodlo": "gh-mcp",
@@ -1916,7 +1876,7 @@
   {
    "tytul": "mrnote-ai/MRNote",
    "opis": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing…",
-   "gwiazdki": 4888,
+   "gwiazdki": 4967,
    "url": "https://github.com/mrnote-ai/MRNote",
    "data": "2026-12-02",
    "zrodlo": "gh-mcp",
